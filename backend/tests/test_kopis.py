@@ -165,6 +165,27 @@ def test_fetch_range_filters_facilities_and_skips_failed_details():
     assert "출처: (재)예술경영지원센터" in out["attribution"]
 
 
+def test_fetch_range_retries_facility_and_skips_if_still_failing():
+    seen = {}
+
+    def get(url, source):
+        path = urlparse(url).path
+        if path.endswith("/pblprfr"):
+            return xml([])
+        fid = path.rsplit("/", 1)[-1]
+        seen[fid] = seen.get(fid, 0) + 1
+        if fid == "FC001247":                                  # 계속 실패 → 건너뜀
+            raise CollectError("kopis_facility: HTTP 502")
+        if fid == "FC001837" and seen[fid] == 1:               # 한 번만 실패 → 재시도로 성공
+            raise CollectError("kopis_facility: HTTP 400")
+        return "<dbs><db><fcltynm>시설</fcltynm></db></dbs>"
+
+    out = kc.fetch_range(SECRET, date(2099, 1, 9), 3, get=get, wait=lambda s: None)
+    assert seen["FC001247"] == 3 and seen["FC001837"] == 2
+    assert out["skipped"] == [{"mt10id": "FC001247", "error": "kopis_facility: HTTP 502"}]
+    assert len(out["facilities"]) == len(kc.FACILITIES) - 1
+
+
 def test_list_window_rejects_more_than_31_days():
     with pytest.raises(ValueError):
         kc.list_window(SECRET, date(2099, 1, 1), date(2099, 2, 5), get=lambda u, s: "", wait=lambda s: None)

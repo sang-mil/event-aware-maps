@@ -140,7 +140,15 @@ def fetch_range(key: str, start: date, days: int, get: Callable = _get_text, wai
         wait(PAUSE_SEC)
     facilities = []
     for fid in FACILITIES:
-        facilities.append(facility(key, fid, get))
+        for attempt in range(3):  # 객석 수는 보조 정보: 일시 오류(400·502 등)는 재시도하고, 계속 안 되면 그 시설만 건너뛴다(객석 수 없이 계산)
+            try:
+                facilities.append(facility(key, fid, get))
+                break
+            except CollectError as e:
+                if attempt == 2:
+                    skipped.append({"mt10id": fid, "error": str(e)})
+                else:
+                    wait(2.0 * (attempt + 1))
         wait(PAUSE_SEC)
     return {"window": {"start": start.isoformat(), "end": end.isoformat()},
             "performances": details, "facilities": facilities, "skipped": skipped,
