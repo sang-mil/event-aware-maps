@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-11-29T15:13:32+09:00",
+  "data": {
+    "date": "2026-12-28",
+    "events": [
+      {
+        "id": "evt_20261228_pf305666_1900",
+        "type": "show",
+        "title": "라라라 송년음악회",
+        "venue_id": "lotte_concert_hall",
+        "area": "jamsil",
+        "date": "2026-12-28",
+        "start_at": "2026-12-28T19:00:00+09:00",
+        "end_at": "2026-12-28T21:00:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": null,
+        "linkable": true
+      }
+    ],
+    "next_event": null
+  }
+}
