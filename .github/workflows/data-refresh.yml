@@ -1,7 +1,7 @@
 # 데이터 갱신: KSPO 수집 → DB → 행사·혼잡·추천 계산 → 스키마 검증 → gh-pages 브랜치 data/ 에 발행.
 # - 인증키는 저장소 Secrets(KSPO_LINKED_KEY, KSPO_PERF_KEY)에서만 읽는다. 로그에 찍지 않는다.
 # - 승하차는 저장소의 요약 파일(backend/data/seed)을 쓴다.
-# - 어느 단계든 실패하면 발행하지 않아 gh-pages 의 기존 데이터가 그대로 남는다.
+# - 자료 수집이 실패하면 지난번에 받은 자료(Actions 캐시)를 다시 써서 나머지와 함께 발행한다. 지난번 자료도 없을 때만 발행을 보류해 gh-pages 의 기존 데이터를 그대로 둔다.
 # - gh-pages 의 data/ 폴더만 바꾼다(프런트 화면 파일은 건드리지 않음). force push 하지 않는다.
 # - 기준 시각(updated_at)만 다르고 내용이 같으면 커밋하지 않는다(기록이 쓸데없이 쌓이지 않게).
 name: data-refresh
@@ -30,7 +30,17 @@ jobs:
       - name: 의존성 설치
         run: pip install -r backend/requirements.txt
 
-      - name: KSPO 연계 자료 수집 (실패 시 기존 공개 데이터 유지)
+      - name: 지난번 받은 자료 불러오기 (수집이 실패하면 이걸 다시 씀)
+        uses: actions/cache@v4
+        with:
+          path: |
+            backend/data/raw/kspo_linked.json
+            backend/data/raw/kspo_perf.json
+            backend/data/raw/kopis_upcoming.json
+          key: raw-v1-${{ github.run_id }}
+          restore-keys: raw-v1-
+
+      - name: KSPO 연계 자료 수집 (실패 시 지난번 자료 재사용)
         id: kspo_linked
         continue-on-error: true
         env:
@@ -44,7 +54,7 @@ jobs:
           KSPO_PERF_KEY: ${{ secrets.KSPO_PERF_KEY }}
         run: python backend/cli.py collect kspo_perf
 
-      - name: KOPIS 앞으로 30일 공연 수집 (실패 시 발행 보류, 기존 공개 데이터 유지)
+      - name: KOPIS 앞으로 30일 공연 수집 (실패 시 지난번 자료 재사용)
         id: kopis
         continue-on-error: true
         env:
@@ -52,12 +62,33 @@ jobs:
           KOPIS_PROXY_TOKEN: ${{ secrets.KOPIS_PROXY_TOKEN }}
         run: python backend/cli.py collect kopis --days 30
 
+      - name: 자료 준비 확인 (새로 받았거나 지난번 자료가 있으면 진행)
+        id: ready
+        run: |
+          ok=true
+          {
+            echo "## 데이터 갱신 자료 상태"
+            for pair in "kspo_linked:${{ steps.kspo_linked.outcome }}:KSPO 연계 자료" "kspo_perf:${{ steps.kspo_perf.outcome }}:KSPO 공연정보" "kopis_upcoming:${{ steps.kopis.outcome }}:KOPIS 앞으로 30일 공연"; do
+              IFS=: read -r name outcome label <<< "$pair"
+              file="backend/data/raw/${name}.json"
+              if [[ "$outcome" == "success" ]]; then
+                echo "- ${label}: 새로 받음"
+              elif [[ -f "$file" ]]; then
+                echo "- ${label}: 이번 수집 실패 → 지난번에 받은 자료($(python -c "import json,sys;print(json.load(open(sys.argv[1])).get('fetched_at','?'))" "$file"))를 다시 씀"
+              else
+                echo "- ${label}: 이번 수집 실패, 지난번 자료도 없음 → 발행 보류"
+                ok=false
+              fi
+            done
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "ok=$ok" >> "$GITHUB_OUTPUT"
+
       - name: DB 만들기 (승하차는 요약 파일)
-        if: steps.kspo_linked.outcome == 'success' && steps.kspo_perf.outcome == 'success' && steps.kopis.outcome == 'success'
+        if: steps.ready.outputs.ok == 'true'
         run: python backend/cli.py build-db
 
       - name: 발행된 도보 경로 받기 (없으면 도보 시간은 '정보 없음')
-        if: steps.kspo_linked.outcome == 'success' && steps.kspo_perf.outcome == 'success' && steps.kopis.outcome == 'success'
+        if: steps.ready.outputs.ok == 'true'
         run: |
           if git fetch --depth=1 origin gh-pages 2>/dev/null && git show origin/gh-pages:data/walk-routes.json > backend/data/raw/walk-routes.json 2>/dev/null; then
             echo "walk-routes.json 받음"
@@ -67,13 +98,13 @@ jobs:
           fi
 
       - name: 계산하고 검증해서 만들기
-        if: steps.kspo_linked.outcome == 'success' && steps.kspo_perf.outcome == 'success' && steps.kopis.outcome == 'success'
+        if: steps.ready.outputs.ok == 'true'
         run: |
           AS_OF="$(TZ=Asia/Seoul date +%Y-%m-%dT%H:%M:%S)+09:00"
           python backend/cli.py build --out site_data --as-of "$AS_OF"
 
       - name: gh-pages 준비
-        if: steps.kspo_linked.outcome == 'success' && steps.kspo_perf.outcome == 'success' && steps.kopis.outcome == 'success'
+        if: steps.ready.outputs.ok == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -87,7 +118,7 @@ jobs:
           fi
 
       - name: 내용이 바뀌었는지 확인 (updated_at 제외)
-        if: steps.kspo_linked.outcome == 'success' && steps.kspo_perf.outcome == 'success' && steps.kopis.outcome == 'success'
+        if: steps.ready.outputs.ok == 'true'
         id: diff
         run: |
           python - <<'PY'
@@ -109,7 +140,7 @@ jobs:
           PY
 
       - name: gh-pages data/ 에 발행
-        if: steps.kspo_linked.outcome == 'success' && steps.kspo_perf.outcome == 'success' && steps.kopis.outcome == 'success' && steps.diff.outputs.changed == 'true'
+        if: steps.ready.outputs.ok == 'true' && steps.diff.outputs.changed == 'true'
         run: |
           # walk-routes.json 은 walk-routes-refresh 가 따로 발행하므로 지우지 않고 남긴다
           mkdir -p pages/data
@@ -120,22 +151,3 @@ jobs:
           git add -A data .nojekyll
           git commit -q -m "data: 데이터 갱신 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
           git push origin gh-pages
-
-      - name: 필수 자료 실패 안내
-        if: always() && (steps.kspo_linked.outcome == 'failure' || steps.kspo_perf.outcome == 'failure' || steps.kopis.outcome == 'failure')
-        run: |
-          {
-            echo "## 이번 데이터 갱신은 보류됐어요"
-            echo "필수 자료(KSPO·KOPIS)를 모두 받지 못해 계산·검증·발행을 건너뛰었습니다."
-            echo "불완전한 자료로 새 결과를 만들지 않았고, 공개 중인 이전 데이터는 그대로 유지됩니다."
-            if [[ "${{ steps.kspo_linked.outcome }}" == "failure" ]]; then
-              echo "- KSPO 연계 자료 수집에 실패했습니다."
-            fi
-            if [[ "${{ steps.kspo_perf.outcome }}" == "failure" ]]; then
-              echo "- KSPO 공연정보 수집에 실패했습니다."
-            fi
-            if [[ "${{ steps.kopis.outcome }}" == "failure" ]]; then
-              echo "- KOPIS 앞으로 30일 공연 수집에 실패했습니다."
-            fi
-            echo "다음 예약 실행에서 다시 시도합니다."
-          } >> "$GITHUB_STEP_SUMMARY"
