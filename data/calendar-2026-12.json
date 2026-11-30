@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-29T15:13:32+09:00",
+  "updated_at": "2026-11-30T11:26:34+09:00",
   "data": {
     "month": "2026-12",
     "days": [
@@ -74,12 +74,15 @@
         "date": "2026-12-04",
         "has_show": true,
         "has_game": false,
-        "count": 4,
+        "count": 5,
         "by_venue": {
           "charlotte_theater": {
             "show": true
           },
           "kspo_dome": {
+            "show": true
+          },
+          "lotte_concert_hall": {
             "show": true
           },
           "woori_art_hall": {
@@ -99,7 +102,7 @@
         "date": "2026-12-05",
         "has_show": true,
         "has_game": false,
-        "count": 9,
+        "count": 10,
         "by_venue": {
           "lotte_concert_hall": {
             "show": true
@@ -117,6 +120,9 @@
             "show": true
           },
           "jamsil_student_gym": {
+            "show": true
+          },
+          "olympic_hall": {
             "show": true
           }
         },
@@ -133,7 +139,7 @@
         "date": "2026-12-06",
         "has_show": true,
         "has_game": false,
-        "count": 6,
+        "count": 7,
         "by_venue": {
           "woori_art_hall": {
             "show": true
@@ -151,6 +157,9 @@
             "show": true
           },
           "lotte_concert_hall": {
+            "show": true
+          },
+          "olympic_hall": {
             "show": true
           }
         },
@@ -470,7 +479,7 @@
         "date": "2026-12-20",
         "has_show": true,
         "has_game": false,
-        "count": 6,
+        "count": 7,
         "by_venue": {
           "woori_art_hall": {
             "show": true
@@ -488,6 +497,9 @@
             "show": true
           },
           "olympic_hall": {
+            "show": true
+          },
+          "lotte_concert_hall": {
             "show": true
           }
         },
@@ -564,9 +576,15 @@
         "date": "2026-12-24",
         "has_show": true,
         "has_game": false,
-        "count": 3,
+        "count": 5,
         "by_venue": {
+          "kspo_dome": {
+            "show": true
+          },
           "charlotte_theater": {
+            "show": true
+          },
+          "lotte_concert_hall": {
             "show": true
           },
           "woori_art_hall": {
@@ -577,10 +595,10 @@
           }
         },
         "by_area": {
-          "jamsil": {
+          "olympic_park": {
             "show": true
           },
-          "olympic_park": {
+          "jamsil": {
             "show": true
           }
         }
@@ -589,7 +607,7 @@
         "date": "2026-12-25",
         "has_show": true,
         "has_game": false,
-        "count": 7,
+        "count": 8,
         "by_venue": {
           "charlotte_theater": {
             "show": true
@@ -598,6 +616,9 @@
             "show": true
           },
           "olympic_hall": {
+            "show": true
+          },
+          "kspo_dome": {
             "show": true
           },
           "ticketlink_live_arena": {
@@ -620,7 +641,7 @@
         "date": "2026-12-26",
         "has_show": true,
         "has_game": false,
-        "count": 8,
+        "count": 9,
         "by_venue": {
           "charlotte_theater": {
             "show": true
@@ -629,6 +650,9 @@
             "show": true
           },
           "woori_art_hall": {
+            "show": true
+          },
+          "kspo_dome": {
             "show": true
           },
           "olympic_hall": {
@@ -654,7 +678,7 @@
         "date": "2026-12-27",
         "has_show": true,
         "has_game": false,
-        "count": 5,
+        "count": 6,
         "by_venue": {
           "woori_art_hall": {
             "show": true
@@ -663,6 +687,9 @@
             "show": true
           },
           "muse_live": {
+            "show": true
+          },
+          "kspo_dome": {
             "show": true
           },
           "ticketlink_live_arena": {
@@ -688,6 +715,22 @@
         "count": 1,
         "by_venue": {
           "lotte_concert_hall": {
+            "show": true
+          }
+        },
+        "by_area": {
+          "jamsil": {
+            "show": true
+          }
+        }
+      },
+      {
+        "date": "2026-12-29",
+        "has_show": true,
+        "has_game": false,
+        "count": 1,
+        "by_venue": {
+          "charlotte_theater": {
             "show": true
           }
         },

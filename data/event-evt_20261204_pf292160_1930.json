@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-29T15:13:32+09:00",
+  "updated_at": "2026-11-30T11:26:34+09:00",
   "data": {
     "id": "evt_20261204_pf292160_1930",
     "type": "show",
@@ -72,6 +72,15 @@
         "venue_id": "kspo_dome",
         "start_at": "2026-12-04T19:00:00+09:00",
         "end_at": "2026-12-04T21:00:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20261204_pf305390_1930",
+        "title": "더벨과 함께하는 송년음악회: 겨울의 시, 라포엠",
+        "venue_id": "lotte_concert_hall",
+        "start_at": "2026-12-04T19:30:00+09:00",
+        "end_at": "2026-12-04T21:30:00+09:00",
         "end_at_source": "estimated",
         "type": "show"
       },

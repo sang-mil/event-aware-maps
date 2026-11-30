@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-29T15:13:32+09:00",
+  "updated_at": "2026-11-30T11:26:34+09:00",
   "data": {
     "id": "evt_20261225_pf292160_1930",
     "type": "show",
@@ -23,14 +23,14 @@
           {
             "station_id": "sports_complex",
             "level": "normal",
-            "message": "1,130명, 평소와 비슷해요",
+            "message": "1,302명, 평소의 1.2배예요",
             "walk_min": null,
             "uncertain": true
           },
           {
             "station_id": "jamsil_saenae",
             "level": "normal",
-            "message": "973명, 평소와 비슷해요",
+            "message": "1,065명, 평소와 비슷해요",
             "walk_min": null,
             "uncertain": true
           }
@@ -82,6 +82,15 @@
         "start_at": "2026-12-25T17:00:00+09:00",
         "end_at": null,
         "end_at_source": null,
+        "type": "show"
+      },
+      {
+        "id": "evt_20261225_pf307297_1800",
+        "title": "THE BOYZ CONCERT: ZENERATION Ⅲ",
+        "venue_id": "kspo_dome",
+        "start_at": "2026-12-25T18:00:00+09:00",
+        "end_at": "2026-12-25T20:00:00+09:00",
+        "end_at_source": "estimated",
         "type": "show"
       },
       {

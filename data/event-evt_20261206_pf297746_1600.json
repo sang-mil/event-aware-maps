@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-29T15:13:32+09:00",
+  "updated_at": "2026-11-30T11:26:34+09:00",
   "data": {
     "id": "evt_20261206_pf297746_1600",
     "type": "show",
@@ -45,14 +45,14 @@
           {
             "station_id": "olympic_park",
             "level": "crowded",
-            "message": "892명, 평소의 1.9배예요",
+            "message": "1,659명, 평소의 3.5배예요",
             "walk_min": 12,
             "uncertain": false
           },
           {
             "station_id": "bangi",
             "level": "normal",
-            "message": "355명, 평소와 비슷해요",
+            "message": "350명, 평소와 비슷해요",
             "walk_min": 27,
             "uncertain": false
           }
@@ -103,6 +103,15 @@
         "venue_id": "lotte_concert_hall",
         "start_at": "2026-12-06T17:00:00+09:00",
         "end_at": "2026-12-06T19:40:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20261206_pf302170_1700",
+        "title": "비 (RAIN) 콘서트: THE SMOKE",
+        "venue_id": "olympic_hall",
+        "start_at": "2026-12-06T17:00:00+09:00",
+        "end_at": "2026-12-06T19:00:00+09:00",
         "end_at_source": "estimated",
         "type": "show"
       }

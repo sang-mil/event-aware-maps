@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-29T15:13:32+09:00",
+  "updated_at": "2026-11-30T11:26:34+09:00",
   "data": {
     "id": "evt_20261224_pf293285_1930",
     "type": "show",
@@ -26,14 +26,14 @@
           {
             "station_id": "olympic_park",
             "level": "crowded",
-            "message": "605명, 평소의 1.7배예요",
+            "message": "3,356명, 평소의 9.5배예요",
             "walk_min": 13,
             "uncertain": false
           },
           {
             "station_id": "bangi",
             "level": "normal",
-            "message": "453명, 평소와 비슷해요",
+            "message": "437명, 평소와 비슷해요",
             "walk_min": 23,
             "uncertain": false
           }
@@ -44,15 +44,15 @@
         "stations": [
           {
             "station_id": "olympic_park",
-            "level": "normal",
-            "message": "293명, 평소의 1.2배예요",
+            "level": "crowded",
+            "message": "709명, 평소의 2.8배예요",
             "walk_min": 13,
             "uncertain": false
           },
           {
             "station_id": "bangi",
             "level": "normal",
-            "message": "470명, 평소와 비슷해요",
+            "message": "437명, 평소와 비슷해요",
             "walk_min": 23,
             "uncertain": false
           }
@@ -61,11 +61,29 @@
     },
     "same_day": [
       {
+        "id": "evt_20261224_pf307297_1930",
+        "title": "THE BOYZ CONCERT: ZENERATION Ⅲ",
+        "venue_id": "kspo_dome",
+        "start_at": "2026-12-24T19:30:00+09:00",
+        "end_at": "2026-12-24T21:30:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
         "id": "evt_20261224_pf292160_1930",
         "title": "겨울왕국 [서울]",
         "venue_id": "charlotte_theater",
         "start_at": "2026-12-24T19:30:00+09:00",
         "end_at": "2026-12-24T21:45:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20261224_pf303502_1930",
+        "title": "대니 구 크리스마스 콘서트: HOME [서울 송파]",
+        "venue_id": "lotte_concert_hall",
+        "start_at": "2026-12-24T19:30:00+09:00",
+        "end_at": "2026-12-24T21:10:00+09:00",
         "end_at_source": "estimated",
         "type": "show"
       },

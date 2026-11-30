@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-29T15:13:32+09:00",
+  "updated_at": "2026-11-30T11:26:34+09:00",
   "data": {
     "id": "evt_20261205_pf293285_1900",
     "type": "show",
@@ -26,14 +26,14 @@
           {
             "station_id": "olympic_park",
             "level": "crowded",
-            "message": "585명, 평소의 1.8배예요",
+            "message": "701명, 평소의 2.1배예요",
             "walk_min": 13,
             "uncertain": false
           },
           {
             "station_id": "bangi",
             "level": "normal",
-            "message": "412명, 평소와 비슷해요",
+            "message": "402명, 평소와 비슷해요",
             "walk_min": 23,
             "uncertain": false
           }
@@ -111,6 +111,15 @@
         "venue_id": "jamsil_student_gym",
         "start_at": "2026-12-05T18:00:00+09:00",
         "end_at": "2026-12-05T19:50:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20261205_pf302170_1800",
+        "title": "비 (RAIN) 콘서트: THE SMOKE",
+        "venue_id": "olympic_hall",
+        "start_at": "2026-12-05T18:00:00+09:00",
+        "end_at": "2026-12-05T20:00:00+09:00",
         "end_at_source": "estimated",
         "type": "show"
       },

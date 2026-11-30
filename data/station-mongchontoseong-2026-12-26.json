@@ -1,39 +1,39 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-29T15:13:32+09:00",
+  "updated_at": "2026-11-30T11:26:34+09:00",
   "data": {
     "station_id": "mongchontoseong",
     "date": "2026-12-26",
-    "focus_hour": "20",
+    "focus_hour": "19",
     "alternatives_title": null,
     "alternatives": [],
     "notify_hour": null,
     "no_data": null,
     "focus_level": "normal",
     "headline": {
-      "highlight": "20시대",
+      "highlight": "19시대",
       "text": "에 타기 좋아요"
     },
-    "description": "공연이 끝나는 20시대엔 평소와 비슷하게 탈 거예요.\n21시대엔 332명으로 비슷해요.",
+    "description": "공연이 끝나는 19시대엔 평소와 비슷하게 탈 거예요.\n20시대엔 331명으로 줄어요.",
     "slots": [
       {
         "hour": "19",
-        "expected": 421,
+        "expected": 425,
         "baseline": 434,
         "ratio": 1.0,
         "level": "normal",
-        "message": "421명, 평소와 비슷해요",
+        "message": "425명, 평소와 비슷해요",
         "recommended": true,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "20",
-        "expected": 325,
+        "expected": 331,
         "baseline": 326,
         "ratio": 1.0,
         "level": "normal",
-        "message": "325명, 평소와 비슷해요",
+        "message": "331명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"

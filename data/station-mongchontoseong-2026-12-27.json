@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-29T15:13:32+09:00",
+  "updated_at": "2026-11-30T11:26:34+09:00",
   "data": {
     "station_id": "mongchontoseong",
     "date": "2026-12-27",
@@ -18,11 +18,11 @@
     "slots": [
       {
         "hour": "19",
-        "expected": 436,
+        "expected": 442,
         "baseline": 434,
         "ratio": 1.0,
         "level": "normal",
-        "message": "436명, 평소와 비슷해요",
+        "message": "442명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"

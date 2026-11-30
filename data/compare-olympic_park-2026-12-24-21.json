@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-29T15:13:32+09:00",
+  "updated_at": "2026-11-30T11:26:34+09:00",
   "data": {
     "condition_label": {
       "to_name": null,
@@ -22,9 +22,9 @@
         "station_id": "bangi",
         "board_hour": "21",
         "walk_min": null,
-        "expected": 453,
+        "expected": 437,
         "level": "normal",
-        "compare_message": "453명, 평소와 비슷해요",
+        "compare_message": "437명, 평소와 비슷해요",
         "walk_by_venue": {
           "kspo_dome": {
             "walk_min": 27,
@@ -51,13 +51,13 @@
             "distance_m": 1602
           }
         },
-        "share": 0.72,
+        "share": 1.0,
         "share_by_venue": {
           "grass_88": 0.0,
           "kspo_dome": 0.0,
-          "muse_live": 0.72,
-          "olympic_hall": 0.72,
-          "ticketlink_live_arena": 0.72,
+          "muse_live": 1.0,
+          "olympic_hall": 1.0,
+          "ticketlink_live_arena": 1.0,
           "woori_art_hall": 0.0
         },
         "uncertain": false
@@ -71,58 +71,9 @@
         "station_id": "olympic_park",
         "board_hour": "22",
         "walk_min": null,
-        "expected": 293,
-        "level": "normal",
-        "compare_message": "293명, 평소의 1.2배예요",
-        "walk_by_venue": {
-          "kspo_dome": {
-            "walk_min": 12,
-            "distance_m": 783
-          },
-          "olympic_hall": {
-            "walk_min": 9,
-            "distance_m": 571
-          },
-          "ticketlink_live_arena": {
-            "walk_min": 10,
-            "distance_m": 607
-          },
-          "woori_art_hall": {
-            "walk_min": 13,
-            "distance_m": 824
-          },
-          "muse_live": {
-            "walk_min": 14,
-            "distance_m": 874
-          },
-          "grass_88": {
-            "walk_min": 16,
-            "distance_m": 1062
-          }
-        },
-        "share": 0.28,
-        "share_by_venue": {
-          "grass_88": 1.0,
-          "kspo_dome": 1.0,
-          "muse_live": 0.28,
-          "olympic_hall": 0.28,
-          "ticketlink_live_arena": 0.28,
-          "woori_art_hall": 1.0
-        },
-        "uncertain": false
-      },
-      {
-        "id": "now_olympic",
-        "kind": "board_now",
-        "recommended": false,
-        "title": "올림픽공원역에서 21시대에 타기",
-        "subtitle": "가장 가까운 역",
-        "station_id": "olympic_park",
-        "board_hour": "21",
-        "walk_min": null,
-        "expected": 605,
+        "expected": 709,
         "level": "crowded",
-        "compare_message": "605명, 평소의 1.7배예요",
+        "compare_message": "709명, 평소의 2.8배예요",
         "walk_by_venue": {
           "kspo_dome": {
             "walk_min": 12,
@@ -151,12 +102,61 @@
         },
         "share": 0.0,
         "share_by_venue": {
-          "grass_88": 0.0,
-          "kspo_dome": 0.0,
+          "grass_88": 0.77,
+          "kspo_dome": 0.77,
           "muse_live": 0.0,
           "olympic_hall": 0.0,
           "ticketlink_live_arena": 0.0,
-          "woori_art_hall": 0.0
+          "woori_art_hall": 0.77
+        },
+        "uncertain": false
+      },
+      {
+        "id": "now_olympic",
+        "kind": "board_now",
+        "recommended": false,
+        "title": "올림픽공원역에서 21시대에 타기",
+        "subtitle": "가장 가까운 역",
+        "station_id": "olympic_park",
+        "board_hour": "21",
+        "walk_min": null,
+        "expected": 3356,
+        "level": "crowded",
+        "compare_message": "3,356명, 평소의 9.5배예요",
+        "walk_by_venue": {
+          "kspo_dome": {
+            "walk_min": 12,
+            "distance_m": 783
+          },
+          "olympic_hall": {
+            "walk_min": 9,
+            "distance_m": 571
+          },
+          "ticketlink_live_arena": {
+            "walk_min": 10,
+            "distance_m": 607
+          },
+          "woori_art_hall": {
+            "walk_min": 13,
+            "distance_m": 824
+          },
+          "muse_live": {
+            "walk_min": 14,
+            "distance_m": 874
+          },
+          "grass_88": {
+            "walk_min": 16,
+            "distance_m": 1062
+          }
+        },
+        "share": 0.0,
+        "share_by_venue": {
+          "grass_88": 0.23,
+          "kspo_dome": 0.23,
+          "muse_live": 0.0,
+          "olympic_hall": 0.0,
+          "ticketlink_live_arena": 0.0,
+          "woori_art_hall": 0.23
         },
         "uncertain": false
       }

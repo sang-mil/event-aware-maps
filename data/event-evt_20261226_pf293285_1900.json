@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-29T15:13:32+09:00",
+  "updated_at": "2026-11-30T11:26:34+09:00",
   "data": {
     "id": "evt_20261226_pf293285_1900",
     "type": "show",
@@ -84,6 +84,15 @@
         "venue_id": "woori_art_hall",
         "start_at": "2026-12-26T15:00:00+09:00",
         "end_at": "2026-12-26T17:00:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20261226_pf307297_1700",
+        "title": "THE BOYZ CONCERT: ZENERATION Ⅲ",
+        "venue_id": "kspo_dome",
+        "start_at": "2026-12-26T17:00:00+09:00",
+        "end_at": "2026-12-26T19:00:00+09:00",
         "end_at_source": "estimated",
         "type": "show"
       },

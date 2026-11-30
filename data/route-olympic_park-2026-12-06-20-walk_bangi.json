@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-29T15:13:32+09:00",
+  "updated_at": "2026-11-30T11:26:34+09:00",
   "data": {
     "option_id": "walk_bangi",
     "board_station_id": "bangi",
@@ -10,7 +10,7 @@
     "arrive_at": null,
     "last_train_at": null,
     "level": "normal",
-    "message": "336명, 평소와 비슷해요",
+    "message": "327명, 평소와 비슷해요",
     "steps": [
       {
         "type": "start",
@@ -39,14 +39,14 @@
       "items": [
         {
           "station_id": "olympic_park",
-          "expected": 378
+          "expected": 493
         },
         {
           "station_id": "bangi",
-          "expected": 336
+          "expected": 327
         }
       ],
-      "note": "20시대 예상: 올림픽공원역 378명, 방이역 336명"
+      "note": "20시대 예상: 올림픽공원역 493명, 방이역 327명"
     },
     "map_links": null,
     "walk_by_venue": {
