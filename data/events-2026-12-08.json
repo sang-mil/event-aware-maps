@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-01T18:44:45+09:00",
+  "updated_at": "2026-12-03T01:36:29+09:00",
   "data": {
     "date": "2026-12-08",
     "events": [
@@ -13,6 +13,22 @@
         "date": "2026-12-08",
         "start_at": "2026-12-08T19:30:00+09:00",
         "end_at": "2026-12-08T21:45:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": null,
+        "linkable": true
+      },
+      {
+        "id": "evt_20261208_pf307819_1930",
+        "type": "show",
+        "title": "제90회 한국예술종합학교 크누아심포니오케스트라 정기연주회",
+        "venue_id": "lotte_concert_hall",
+        "area": "jamsil",
+        "date": "2026-12-08",
+        "start_at": "2026-12-08T19:30:00+09:00",
+        "end_at": "2026-12-08T20:55:00+09:00",
         "end_at_source": "estimated",
         "status": "scheduled",
         "change": null,

@@ -1,9 +1,25 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-01T18:44:45+09:00",
+  "updated_at": "2026-12-03T01:36:29+09:00",
   "data": {
     "date": "2026-12-29",
     "events": [
+      {
+        "id": "evt_20261229_pf307880_1930",
+        "type": "show",
+        "title": "SERIES.L, 적재: Resonance",
+        "venue_id": "lotte_concert_hall",
+        "area": "jamsil",
+        "date": "2026-12-29",
+        "start_at": "2026-12-29T19:30:00+09:00",
+        "end_at": "2026-12-29T21:30:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": null,
+        "linkable": true
+      },
       {
         "id": "evt_20261229_pf292160_1930",
         "type": "show",

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-01T18:44:45+09:00",
+  "updated_at": "2026-12-03T01:36:29+09:00",
   "data": {
     "condition_label": {
       "to_name": null,
@@ -22,9 +22,9 @@
         "station_id": "bangi",
         "board_hour": "19",
         "walk_min": null,
-        "expected": 362,
+        "expected": 357,
         "level": "normal",
-        "compare_message": "362명, 평소와 비슷해요",
+        "compare_message": "357명, 평소와 비슷해요",
         "walk_by_venue": {
           "kspo_dome": {
             "walk_min": 27,
@@ -71,9 +71,9 @@
         "station_id": "olympic_park",
         "board_hour": "20",
         "walk_min": null,
-        "expected": 793,
+        "expected": 938,
         "level": "crowded",
-        "compare_message": "793명, 평소의 2.1배예요",
+        "compare_message": "938명, 평소의 2.5배예요",
         "walk_by_venue": {
           "kspo_dome": {
             "walk_min": 12,
@@ -102,12 +102,12 @@
         },
         "share": 0.0,
         "share_by_venue": {
-          "grass_88": 0.77,
-          "kspo_dome": 0.77,
+          "grass_88": 0.78,
+          "kspo_dome": 0.78,
           "muse_live": 0.0,
           "olympic_hall": 0.0,
           "ticketlink_live_arena": 0.0,
-          "woori_art_hall": 0.77
+          "woori_art_hall": 0.78
         },
         "uncertain": false
       },
@@ -120,9 +120,9 @@
         "station_id": "olympic_park",
         "board_hour": "19",
         "walk_min": null,
-        "expected": 3343,
+        "expected": 4302,
         "level": "crowded",
-        "compare_message": "3,343명, 평소의 7.0배예요",
+        "compare_message": "4,302명, 평소의 9.0배예요",
         "walk_by_venue": {
           "kspo_dome": {
             "walk_min": 12,
@@ -151,12 +151,12 @@
         },
         "share": 0.0,
         "share_by_venue": {
-          "grass_88": 0.23,
-          "kspo_dome": 0.23,
+          "grass_88": 0.22,
+          "kspo_dome": 0.22,
           "muse_live": 0.0,
           "olympic_hall": 0.0,
           "ticketlink_live_arena": 0.0,
-          "woori_art_hall": 0.23
+          "woori_art_hall": 0.22
         },
         "uncertain": false
       }

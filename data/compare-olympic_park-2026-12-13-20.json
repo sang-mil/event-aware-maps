@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-01T18:44:45+09:00",
+  "updated_at": "2026-12-03T01:36:29+09:00",
   "data": {
     "condition_label": {
       "to_name": null,
@@ -11,7 +11,7 @@
       "text": "에서 타면 가장 덜 붐빌 거예요"
     },
     "last_train": null,
-    "similar": true,
+    "similar": false,
     "options": [
       {
         "id": "walk_bangi",
@@ -22,9 +22,9 @@
         "station_id": "bangi",
         "board_hour": "20",
         "walk_min": null,
-        "expected": 303,
+        "expected": 292,
         "level": "normal",
-        "compare_message": "303명, 평소와 비슷해요",
+        "compare_message": "292명, 평소와 비슷해요",
         "walk_by_venue": {
           "kspo_dome": {
             "walk_min": 27,
@@ -51,13 +51,13 @@
             "distance_m": 1602
           }
         },
-        "share": 0.55,
+        "share": 0.56,
         "share_by_venue": {
           "grass_88": 0.0,
           "kspo_dome": 0.0,
-          "muse_live": 0.55,
-          "olympic_hall": 0.55,
-          "ticketlink_live_arena": 0.55,
+          "muse_live": 0.56,
+          "olympic_hall": 0.56,
+          "ticketlink_live_arena": 0.56,
           "woori_art_hall": 0.0
         },
         "uncertain": false
@@ -100,13 +100,13 @@
             "distance_m": 1062
           }
         },
-        "share": 0.45,
+        "share": 0.44,
         "share_by_venue": {
           "grass_88": 1.0,
           "kspo_dome": 1.0,
-          "muse_live": 0.45,
-          "olympic_hall": 0.45,
-          "ticketlink_live_arena": 0.45,
+          "muse_live": 0.44,
+          "olympic_hall": 0.44,
+          "ticketlink_live_arena": 0.44,
           "woori_art_hall": 1.0
         },
         "uncertain": false
@@ -120,9 +120,9 @@
         "station_id": "olympic_park",
         "board_hour": "20",
         "walk_min": null,
-        "expected": 793,
+        "expected": 938,
         "level": "crowded",
-        "compare_message": "793명, 평소의 2.1배예요",
+        "compare_message": "938명, 평소의 2.5배예요",
         "walk_by_venue": {
           "kspo_dome": {
             "walk_min": 12,

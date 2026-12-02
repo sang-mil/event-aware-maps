@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-01T18:44:45+09:00",
+  "updated_at": "2026-12-03T01:36:29+09:00",
   "data": {
     "id": "evt_20261213_pf286543_1500",
     "type": "show",
@@ -73,6 +73,15 @@
         "id": "evt_20261213_pf302745_1700",
         "title": "DAVICHI CONCERT: IN OUR SCENES",
         "venue_id": "kspo_dome",
+        "start_at": "2026-12-13T17:00:00+09:00",
+        "end_at": "2026-12-13T19:00:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20261213_pf307883_1700",
+        "title": "최유리 콘서트: 머무름 [서울 (앵콜) ]",
+        "venue_id": "ticketlink_live_arena",
         "start_at": "2026-12-13T17:00:00+09:00",
         "end_at": "2026-12-13T19:00:00+09:00",
         "end_at_source": "estimated",

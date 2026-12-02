@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-01T18:44:45+09:00",
+  "updated_at": "2026-12-03T01:36:29+09:00",
   "data": {
     "id": "evt_20261212_pf292160_1900",
     "type": "show",
@@ -23,14 +23,14 @@
           {
             "station_id": "sports_complex",
             "level": "normal",
-            "message": "1,242명, 평소의 1.2배예요",
+            "message": "1,302명, 평소의 1.2배예요",
             "walk_min": null,
             "uncertain": true
           },
           {
             "station_id": "jamsil_saenae",
             "level": "normal",
-            "message": "1,033명, 평소와 비슷해요",
+            "message": "1,065명, 평소와 비슷해요",
             "walk_min": null,
             "uncertain": true
           }
@@ -94,9 +94,27 @@
         "type": "show"
       },
       {
+        "id": "evt_20261212_pf307848_1700",
+        "title": "제15회 현대자동차그룹 필하모닉오케스트라 정기연주회",
+        "venue_id": "lotte_concert_hall",
+        "start_at": "2026-12-12T17:00:00+09:00",
+        "end_at": "2026-12-12T19:00:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
         "id": "evt_20261212_pf302745_1800",
         "title": "DAVICHI CONCERT: IN OUR SCENES",
         "venue_id": "kspo_dome",
+        "start_at": "2026-12-12T18:00:00+09:00",
+        "end_at": "2026-12-12T20:00:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20261212_pf307883_1800",
+        "title": "최유리 콘서트: 머무름 [서울 (앵콜) ]",
+        "venue_id": "ticketlink_live_arena",
         "start_at": "2026-12-12T18:00:00+09:00",
         "end_at": "2026-12-12T20:00:00+09:00",
         "end_at_source": "estimated",

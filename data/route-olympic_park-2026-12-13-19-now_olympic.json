@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-01T18:44:45+09:00",
+  "updated_at": "2026-12-03T01:36:29+09:00",
   "data": {
     "option_id": "now_olympic",
     "board_station_id": "olympic_park",
@@ -10,7 +10,7 @@
     "arrive_at": null,
     "last_train_at": null,
     "level": "crowded",
-    "message": "3,343명, 평소의 7.0배예요",
+    "message": "4,302명, 평소의 9.0배예요",
     "steps": [
       {
         "type": "start",
@@ -39,14 +39,14 @@
       "items": [
         {
           "station_id": "olympic_park",
-          "expected": 3343
+          "expected": 4302
         },
         {
           "station_id": "bangi",
-          "expected": 362
+          "expected": 357
         }
       ],
-      "note": "19시대 예상: 올림픽공원역 3,343명, 방이역 362명"
+      "note": "19시대 예상: 올림픽공원역 4,302명, 방이역 357명"
     },
     "map_links": null,
     "walk_by_venue": {

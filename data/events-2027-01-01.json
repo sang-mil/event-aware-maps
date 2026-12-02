@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-03T01:36:29+09:00",
+  "data": {
+    "date": "2027-01-01",
+    "events": [
+      {
+        "id": "evt_20270101_pf292160_1430",
+        "type": "show",
+        "title": "겨울왕국 [서울]",
+        "venue_id": "charlotte_theater",
+        "area": "jamsil",
+        "date": "2027-01-01",
+        "start_at": "2027-01-01T14:30:00+09:00",
+        "end_at": "2027-01-01T16:45:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": null,
+        "linkable": true
+      },
+      {
+        "id": "evt_20270101_pf304238_1800",
+        "type": "show",
+        "title": "Goodbye, Hello in NELL'S ROOM",
+        "venue_id": "jamsil_student_gym",
+        "area": "jamsil",
+        "date": "2027-01-01",
+        "start_at": "2027-01-01T18:00:00+09:00",
+        "end_at": "2027-01-01T20:00:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": {
+          "station_id": "sports_complex",
+          "level": "normal"
+        },
+        "linkable": true
+      },
+      {
+        "id": "evt_20270101_pf305815_1900",
+        "type": "show",
+        "title": "성시경 연말 콘서트: 성시경",
+        "venue_id": "kspo_dome",
+        "area": "olympic_park",
+        "date": "2027-01-01",
+        "start_at": "2027-01-01T19:00:00+09:00",
+        "end_at": "2027-01-01T21:00:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": {
+          "station_id": "olympic_park",
+          "level": "crowded"
+        },
+        "linkable": true
+      },
+      {
+        "id": "evt_20270101_pf292160_1930",
+        "type": "show",
+        "title": "겨울왕국 [서울]",
+        "venue_id": "charlotte_theater",
+        "area": "jamsil",
+        "date": "2027-01-01",
+        "start_at": "2027-01-01T19:30:00+09:00",
+        "end_at": "2027-01-01T21:45:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": null,
+        "linkable": true
+      },
+      {
+        "id": "evt_20270101_pf307150_1930",
+        "type": "show",
+        "title": "지브리 & 디즈니 오케스트라 콘서트 (01.01)",
+        "venue_id": "lotte_concert_hall",
+        "area": "jamsil",
+        "date": "2027-01-01",
+        "start_at": "2027-01-01T19:30:00+09:00",
+        "end_at": "2027-01-01T21:20:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": null,
+        "linkable": true
+      },
+      {
+        "id": "evt_20270101_pf293285_1930",
+        "type": "show",
+        "title": "최현우 30주년 기념 공연: LEGACY",
+        "venue_id": "woori_art_hall",
+        "area": "olympic_park",
+        "date": "2027-01-01",
+        "start_at": "2027-01-01T19:30:00+09:00",
+        "end_at": "2027-01-01T21:30:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": {
+          "station_id": "olympic_park",
+          "level": "crowded"
+        },
+        "linkable": true
+      }
+    ],
+    "next_event": null
+  }
+}

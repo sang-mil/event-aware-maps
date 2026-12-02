@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-01T18:44:45+09:00",
+  "updated_at": "2026-12-03T01:36:29+09:00",
   "data": {
     "condition_label": {
       "to_name": null,
@@ -22,9 +22,9 @@
         "station_id": "bangi",
         "board_hour": "19",
         "walk_min": null,
-        "expected": 316,
-        "level": "normal",
-        "compare_message": "316명, 평소의 0.8배예요",
+        "expected": 295,
+        "level": "relaxed",
+        "compare_message": "295명, 평소의 0.8배예요",
         "walk_by_venue": {
           "kspo_dome": {
             "walk_min": 27,
@@ -71,9 +71,9 @@
         "station_id": "olympic_park",
         "board_hour": "19",
         "walk_min": null,
-        "expected": 1767,
+        "expected": 1952,
         "level": "crowded",
-        "compare_message": "1,767명, 평소의 3.7배예요",
+        "compare_message": "1,952명, 평소의 4.1배예요",
         "walk_by_venue": {
           "kspo_dome": {
             "walk_min": 12,
@@ -102,12 +102,12 @@
         },
         "share": 0.0,
         "share_by_venue": {
-          "grass_88": 0.7,
-          "kspo_dome": 0.7,
+          "grass_88": 0.73,
+          "kspo_dome": 0.73,
           "muse_live": 0.0,
           "olympic_hall": 0.0,
           "ticketlink_live_arena": 0.0,
-          "woori_art_hall": 0.7
+          "woori_art_hall": 0.73
         },
         "uncertain": false
       },
@@ -120,9 +120,9 @@
         "station_id": "olympic_park",
         "board_hour": "20",
         "walk_min": null,
-        "expected": 3293,
+        "expected": 4251,
         "level": "crowded",
-        "compare_message": "3,293명, 평소의 8.7배예요",
+        "compare_message": "4,251명, 평소의 11.3배예요",
         "walk_by_venue": {
           "kspo_dome": {
             "walk_min": 12,
@@ -151,12 +151,12 @@
         },
         "share": 0.0,
         "share_by_venue": {
-          "grass_88": 0.3,
-          "kspo_dome": 0.3,
+          "grass_88": 0.27,
+          "kspo_dome": 0.27,
           "muse_live": 0.0,
           "olympic_hall": 0.0,
           "ticketlink_live_arena": 0.0,
-          "woori_art_hall": 0.3
+          "woori_art_hall": 0.27
         },
         "uncertain": false
       }
