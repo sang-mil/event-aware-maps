@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-03T01:36:29+09:00",
+  "updated_at": "2026-12-04T05:53:28+09:00",
   "data": {
     "month": "2027-01",
     "days": [
@@ -23,6 +23,43 @@
             "show": true
           },
           "woori_art_hall": {
+            "show": true
+          }
+        },
+        "by_area": {
+          "jamsil": {
+            "show": true
+          },
+          "olympic_park": {
+            "show": true
+          }
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "has_show": true,
+        "has_game": false,
+        "count": 10,
+        "by_venue": {
+          "charlotte_theater": {
+            "show": true
+          },
+          "lotte_concert_hall": {
+            "show": true
+          },
+          "muse_live": {
+            "show": true
+          },
+          "woori_art_hall": {
+            "show": true
+          },
+          "ticketlink_live_arena": {
+            "show": true
+          },
+          "jamsil_student_gym": {
+            "show": true
+          },
+          "kspo_dome": {
             "show": true
           }
         },
