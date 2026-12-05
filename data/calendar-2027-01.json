@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-04T05:53:28+09:00",
+  "updated_at": "2026-12-05T11:48:02+09:00",
   "data": {
     "month": "2027-01",
     "days": [
@@ -68,6 +68,37 @@
             "show": true
           },
           "olympic_park": {
+            "show": true
+          }
+        }
+      },
+      {
+        "date": "2027-01-03",
+        "has_show": true,
+        "has_game": false,
+        "count": 5,
+        "by_venue": {
+          "woori_art_hall": {
+            "show": true
+          },
+          "muse_live": {
+            "show": true
+          },
+          "charlotte_theater": {
+            "show": true
+          },
+          "ticketlink_live_arena": {
+            "show": true
+          },
+          "kspo_dome": {
+            "show": true
+          }
+        },
+        "by_area": {
+          "olympic_park": {
+            "show": true
+          },
+          "jamsil": {
             "show": true
           }
         }

@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-05T11:48:02+09:00",
+  "data": {
+    "station_id": "olympic_park",
+    "date": "2027-01-03",
+    "focus_hour": "20",
+    "alternatives_title": "20시대에 타야 한다면",
+    "alternatives": [
+      {
+        "station_id": "bangi",
+        "level": "normal",
+        "walk_min": 18,
+        "transfer_note": "같은 5호선이라 갈아타지 않아요",
+        "message": "320명, 평소와 비슷해요",
+        "uncertain": false
+      },
+      {
+        "station_id": "mongchontoseong",
+        "level": "normal",
+        "walk_min": 34,
+        "transfer_note": null,
+        "message": "331명, 평소와 비슷해요",
+        "uncertain": false
+      },
+      {
+        "station_id": "hanseong_baekje",
+        "level": "normal",
+        "walk_min": 30,
+        "transfer_note": "같은 9호선이라 갈아타지 않아요",
+        "message": "121명, 평소와 비슷해요",
+        "uncertain": false
+      }
+    ],
+    "notify_hour": "22",
+    "no_data": null,
+    "focus_level": "crowded",
+    "headline": {
+      "highlight": "22시대",
+      "text": "에 타면 덜 붐벼요"
+    },
+    "description": "공연이 끝나는 20시대엔 평소의 8.3배가 탈 거예요.\n21시대엔 747명으로 줄어요.",
+    "slots": [
+      {
+        "hour": "19",
+        "expected": 1006,
+        "baseline": 477,
+        "ratio": 2.1,
+        "level": "crowded",
+        "message": "1,006명, 평소의 2.1배예요",
+        "recommended": false,
+        "uncertain": false,
+        "baseline_basis": "weekday_fallback"
+      },
+      {
+        "hour": "20",
+        "expected": 3128,
+        "baseline": 378,
+        "ratio": 8.3,
+        "level": "crowded",
+        "message": "3,128명, 평소의 8.3배예요",
+        "recommended": false,
+        "uncertain": false,
+        "baseline_basis": "weekday_fallback"
+      },
+      {
+        "hour": "21",
+        "expected": 747,
+        "baseline": 332,
+        "ratio": 2.3,
+        "level": "crowded",
+        "message": "747명, 평소의 2.3배예요",
+        "recommended": false,
+        "uncertain": false,
+        "baseline_basis": "weekday_fallback"
+      },
+      {
+        "hour": "22",
+        "expected": 241,
+        "baseline": 241,
+        "ratio": 1.0,
+        "level": "normal",
+        "message": "241명, 평소와 비슷해요",
+        "recommended": true,
+        "uncertain": false,
+        "baseline_basis": "weekday_fallback"
+      },
+      {
+        "hour": "23",
+        "expected": 60,
+        "baseline": 60,
+        "ratio": 1.0,
+        "level": "normal",
+        "message": "60명, 평소와 비슷해요",
+        "recommended": false,
+        "uncertain": false,
+        "baseline_basis": "same_weekday"
+      }
+    ]
+  }
+}
