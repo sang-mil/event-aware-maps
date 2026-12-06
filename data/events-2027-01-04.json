@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-06T11:03:00+09:00",
+  "data": {
+    "date": "2027-01-04",
+    "events": [
+      {
+        "id": "evt_20270104_pf308095_1930",
+        "type": "show",
+        "title": "소리나무숲합창단 창단연주회",
+        "venue_id": "lotte_concert_hall",
+        "area": "jamsil",
+        "date": "2027-01-04",
+        "start_at": "2027-01-04T19:30:00+09:00",
+        "end_at": "2027-01-04T21:00:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": null,
+        "linkable": true
+      }
+    ],
+    "next_event": null
+  }
+}

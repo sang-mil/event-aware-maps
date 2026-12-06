@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-05T11:48:02+09:00",
+  "updated_at": "2026-12-06T11:03:00+09:00",
   "data": {
     "month": "2027-01",
     "days": [
@@ -98,6 +98,22 @@
           "olympic_park": {
             "show": true
           },
+          "jamsil": {
+            "show": true
+          }
+        }
+      },
+      {
+        "date": "2027-01-04",
+        "has_show": true,
+        "has_game": false,
+        "count": 1,
+        "by_venue": {
+          "lotte_concert_hall": {
+            "show": true
+          }
+        },
+        "by_area": {
           "jamsil": {
             "show": true
           }
