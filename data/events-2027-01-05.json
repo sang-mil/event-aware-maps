@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-07T11:17:05+09:00",
+  "data": {
+    "date": "2027-01-05",
+    "events": [
+      {
+        "id": "evt_20270105_pf292160_1930",
+        "type": "show",
+        "title": "겨울왕국 [서울]",
+        "venue_id": "charlotte_theater",
+        "area": "jamsil",
+        "date": "2027-01-05",
+        "start_at": "2027-01-05T19:30:00+09:00",
+        "end_at": "2027-01-05T21:45:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": null,
+        "linkable": true
+      },
+      {
+        "id": "evt_20270105_pf307928_1930",
+        "type": "show",
+        "title": "아르비보 심포니 오케스트라 창단연주회: A New Sound, A New Story",
+        "venue_id": "lotte_concert_hall",
+        "area": "jamsil",
+        "date": "2027-01-05",
+        "start_at": "2027-01-05T19:30:00+09:00",
+        "end_at": "2027-01-05T21:10:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": null,
+        "linkable": true
+      }
+    ],
+    "next_event": null
+  }
+}
