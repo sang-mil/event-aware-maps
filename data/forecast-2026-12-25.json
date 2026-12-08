@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-07T11:17:05+09:00",
+  "updated_at": "2026-12-08T16:01:18+09:00",
   "data": {
     "date": "2026-12-25",
     "day_label": "12월 25일 (금)",
@@ -264,7 +264,7 @@
             "level": "normal",
             "message": "841명, 평소와 비슷해요",
             "recommended": false,
-            "uncertain": true,
+            "uncertain": false,
             "baseline_basis": "same_weekday"
           },
           {
@@ -324,7 +324,7 @@
             "level": "normal",
             "message": "1,291명, 평소와 비슷해요",
             "recommended": true,
-            "uncertain": true,
+            "uncertain": false,
             "baseline_basis": "same_weekday"
           },
           {

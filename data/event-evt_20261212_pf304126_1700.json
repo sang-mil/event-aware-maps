@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-07T11:17:05+09:00",
+  "updated_at": "2026-12-08T16:01:18+09:00",
   "data": {
     "id": "evt_20261212_pf304126_1700",
     "type": "show",
@@ -26,14 +26,14 @@
           {
             "station_id": "olympic_park",
             "level": "crowded",
-            "message": "1,952명, 평소의 4.1배예요",
+            "message": "1,422명, 평소의 3.0배예요",
             "walk_min": 9,
             "uncertain": false
           },
           {
             "station_id": "bangi",
-            "level": "relaxed",
-            "message": "295명, 평소의 0.8배예요",
+            "level": "normal",
+            "message": "356명, 평소와 비슷해요",
             "walk_min": 15,
             "uncertain": false
           }
@@ -45,14 +45,14 @@
           {
             "station_id": "olympic_park",
             "level": "crowded",
-            "message": "4,251명, 평소의 11.3배예요",
+            "message": "1,500명, 평소의 4.0배예요",
             "walk_min": 9,
             "uncertain": false
           },
           {
             "station_id": "bangi",
             "level": "normal",
-            "message": "300명, 평소와 비슷해요",
+            "message": "316명, 평소와 비슷해요",
             "walk_min": 15,
             "uncertain": false
           }
@@ -93,15 +93,6 @@
         "venue_id": "lotte_concert_hall",
         "start_at": "2026-12-12T17:00:00+09:00",
         "end_at": "2026-12-12T19:00:00+09:00",
-        "end_at_source": "estimated",
-        "type": "show"
-      },
-      {
-        "id": "evt_20261212_pf302745_1800",
-        "title": "DAVICHI CONCERT: IN OUR SCENES",
-        "venue_id": "kspo_dome",
-        "start_at": "2026-12-12T18:00:00+09:00",
-        "end_at": "2026-12-12T20:00:00+09:00",
         "end_at_source": "estimated",
         "type": "show"
       },

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-07T11:17:05+09:00",
+  "updated_at": "2026-12-08T16:01:18+09:00",
   "data": {
     "id": "evt_20261225_pf292160_1930",
     "type": "show",
@@ -67,24 +67,6 @@
         "type": "show"
       },
       {
-        "id": "evt_20261225_pf303355_1430",
-        "title": "크리스마스 콘서트: 유키 구라모토와 친구들",
-        "venue_id": "lotte_concert_hall",
-        "start_at": "2026-12-25T14:30:00+09:00",
-        "end_at": "2026-12-25T16:10:00+09:00",
-        "end_at_source": "estimated",
-        "type": "show"
-      },
-      {
-        "id": "evt_20261225_pf302732_1700",
-        "title": "박진영 콘서트: WET",
-        "venue_id": "olympic_hall",
-        "start_at": "2026-12-25T17:00:00+09:00",
-        "end_at": null,
-        "end_at_source": null,
-        "type": "show"
-      },
-      {
         "id": "evt_20261225_pf307297_1800",
         "title": "THE BOYZ CONCERT: ZENERATION Ⅲ",
         "venue_id": "kspo_dome",
@@ -99,15 +81,6 @@
         "venue_id": "ticketlink_live_arena",
         "start_at": "2026-12-25T18:30:00+09:00",
         "end_at": "2026-12-25T20:30:00+09:00",
-        "end_at_source": "estimated",
-        "type": "show"
-      },
-      {
-        "id": "evt_20261225_pf303355_1900",
-        "title": "크리스마스 콘서트: 유키 구라모토와 친구들",
-        "venue_id": "lotte_concert_hall",
-        "start_at": "2026-12-25T19:00:00+09:00",
-        "end_at": "2026-12-25T20:40:00+09:00",
         "end_at_source": "estimated",
         "type": "show"
       },
