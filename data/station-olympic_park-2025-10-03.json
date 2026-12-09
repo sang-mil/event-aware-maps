@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "station_id": "olympic_park",
     "date": "2025-10-03",
@@ -65,11 +65,11 @@
       },
       {
         "hour": "21",
-        "expected": 961,
-        "baseline": 336,
+        "expected": 962,
+        "baseline": 337,
         "ratio": 2.9,
         "level": "crowded",
-        "message": "961명, 평소의 2.9배예요",
+        "message": "962명, 평소의 2.9배예요",
         "recommended": false,
         "uncertain": true,
         "baseline_basis": "weekday_fallback"

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "date": "2026-12-30",
     "day_label": "12월 30일 (수)",
@@ -44,8 +44,8 @@
       "19": [
         "bangi",
         "olympic_park",
-        "hanseong_baekje",
-        "mongchontoseong"
+        "mongchontoseong",
+        "hanseong_baekje"
       ],
       "20": [
         "bangi",
@@ -111,11 +111,11 @@
           },
           {
             "hour": "22",
-            "expected": 296,
+            "expected": 293,
             "baseline": 258,
             "ratio": 1.1,
             "level": "normal",
-            "message": "296명, 평소와 비슷해요",
+            "message": "293명, 평소와 비슷해요",
             "recommended": false,
             "uncertain": false,
             "baseline_basis": "same_weekday"
@@ -280,11 +280,11 @@
           },
           {
             "hour": "21",
-            "expected": 2353,
+            "expected": 2352,
             "baseline": 2338,
             "ratio": 1.0,
             "level": "normal",
-            "message": "2,353명, 평소와 비슷해요",
+            "message": "2,352명, 평소와 비슷해요",
             "recommended": false,
             "uncertain": true,
             "baseline_basis": "same_weekday"
@@ -329,11 +329,11 @@
           },
           {
             "hour": "20",
-            "expected": 945,
+            "expected": 944,
             "baseline": 946,
             "ratio": 1.0,
             "level": "normal",
-            "message": "945명, 평소와 비슷해요",
+            "message": "944명, 평소와 비슷해요",
             "recommended": false,
             "uncertain": true,
             "baseline_basis": "same_weekday"

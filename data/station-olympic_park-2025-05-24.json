@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "station_id": "olympic_park",
     "date": "2025-05-24",
@@ -20,7 +20,7 @@
         "level": "normal",
         "walk_min": 18,
         "transfer_note": "같은 5호선이라 갈아타지 않아요",
-        "message": "391명, 평소와 비슷해요",
+        "message": "394명, 평소와 비슷해요",
         "uncertain": false
       },
       {
@@ -39,48 +39,48 @@
       "highlight": "19시대",
       "text": "에 타면 덜 붐벼요"
     },
-    "description": "공연이 끝나는 21시대엔 평소의 12.1배가 탈 거예요.\n22시대엔 823명으로 줄어요.",
+    "description": "공연이 끝나는 21시대엔 평소의 12.1배가 탈 거예요.\n22시대엔 821명으로 줄어요.",
     "slots": [
       {
         "hour": "19",
-        "expected": 299,
-        "baseline": 480,
+        "expected": 301,
+        "baseline": 482,
         "ratio": 0.6,
         "level": "relaxed",
-        "message": "299명, 평소의 0.6배예요",
+        "message": "301명, 평소의 0.6배예요",
         "recommended": true,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "20",
-        "expected": 1787,
+        "expected": 1786,
         "baseline": 378,
         "ratio": 4.7,
         "level": "crowded",
-        "message": "1,787명, 평소의 4.7배예요",
+        "message": "1,786명, 평소의 4.7배예요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "21",
-        "expected": 3838,
-        "baseline": 318,
+        "expected": 3839,
+        "baseline": 317,
         "ratio": 12.1,
         "level": "crowded",
-        "message": "3,838명, 평소의 12.1배예요",
+        "message": "3,839명, 평소의 12.1배예요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "22",
-        "expected": 823,
-        "baseline": 234,
+        "expected": 821,
+        "baseline": 233,
         "ratio": 3.5,
         "level": "crowded",
-        "message": "823명, 평소의 3.5배예요",
+        "message": "821명, 평소의 3.5배예요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"

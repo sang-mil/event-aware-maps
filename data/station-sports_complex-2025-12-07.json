@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "station_id": "sports_complex",
     "date": "2025-12-07",
@@ -9,42 +9,42 @@
     "alternatives": [],
     "notify_hour": null,
     "no_data": null,
-    "focus_level": "crowded",
+    "focus_level": "normal",
     "headline": {
-      "highlight": "22시대",
-      "text": "에 타면 덜 붐벼요"
+      "highlight": "19시대",
+      "text": "에 타기 좋아요"
     },
-    "description": "공연이 끝나는 19시대엔 평소의 1.5배가 탈 거예요.\n20시대엔 1,031명으로 비슷해요.",
+    "description": "공연이 끝나는 19시대엔 평소의 1.5배가 탈 거예요.\n20시대엔 990명으로 비슷해요.",
     "slots": [
       {
         "hour": "19",
-        "expected": 1021,
+        "expected": 973,
         "baseline": 664,
         "ratio": 1.5,
-        "level": "crowded",
-        "message": "1,021명, 평소의 1.5배예요",
+        "level": "normal",
+        "message": "973명, 평소의 1.5배예요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "20",
-        "expected": 1031,
+        "expected": 990,
         "baseline": 540,
-        "ratio": 1.9,
+        "ratio": 1.8,
         "level": "crowded",
-        "message": "1,031명, 평소의 1.9배예요",
+        "message": "990명, 평소의 1.8배예요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "21",
-        "expected": 1240,
-        "baseline": 1056,
+        "expected": 1242,
+        "baseline": 1058,
         "ratio": 1.2,
         "level": "normal",
-        "message": "1,240명, 평소의 1.2배예요",
+        "message": "1,242명, 평소의 1.2배예요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
@@ -62,11 +62,11 @@
       },
       {
         "hour": "23",
-        "expected": 113,
-        "baseline": 113,
+        "expected": 112,
+        "baseline": 112,
         "ratio": 1.0,
         "level": "normal",
-        "message": "113명, 평소와 비슷해요",
+        "message": "112명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "same_weekday"

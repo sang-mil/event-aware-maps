@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "date": "2025-08-22",
     "day_label": "8월 22일 (금)",
@@ -100,11 +100,11 @@
           },
           {
             "hour": "21",
-            "expected": 300,
-            "baseline": 325,
+            "expected": 302,
+            "baseline": 327,
             "ratio": 0.9,
             "level": "normal",
-            "message": "300명, 평소와 비슷해요",
+            "message": "302명, 평소와 비슷해요",
             "recommended": true,
             "uncertain": false,
             "baseline_basis": "weekday_fallback"
@@ -122,11 +122,11 @@
           },
           {
             "hour": "23",
-            "expected": 1476,
+            "expected": 1475,
             "baseline": 74,
             "ratio": 19.9,
             "level": "crowded",
-            "message": "1,476명, 평소의 19.9배예요",
+            "message": "1,475명, 평소의 19.9배예요",
             "recommended": false,
             "uncertain": false,
             "baseline_basis": "weekday_fallback"
@@ -209,22 +209,22 @@
           },
           {
             "hour": "20",
-            "expected": 328,
-            "baseline": 328,
+            "expected": 330,
+            "baseline": 330,
             "ratio": 1.0,
             "level": "normal",
-            "message": "328명, 평소와 비슷해요",
+            "message": "330명, 평소와 비슷해요",
             "recommended": false,
             "uncertain": false,
             "baseline_basis": "weekday_fallback"
           },
           {
             "hour": "21",
-            "expected": 270,
+            "expected": 269,
             "baseline": 325,
             "ratio": 0.8,
             "level": "normal",
-            "message": "270명, 평소의 0.8배예요",
+            "message": "269명, 평소의 0.8배예요",
             "recommended": true,
             "uncertain": false,
             "baseline_basis": "weekday_fallback"
@@ -280,11 +280,11 @@
           },
           {
             "hour": "21",
-            "expected": 944,
-            "baseline": 1001,
+            "expected": 942,
+            "baseline": 1002,
             "ratio": 0.9,
             "level": "normal",
-            "message": "944명, 평소와 비슷해요",
+            "message": "942명, 평소와 비슷해요",
             "recommended": true,
             "uncertain": false,
             "baseline_basis": "weekday_fallback"

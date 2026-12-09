@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "station_id": "hanseong_baekje",
     "date": "2025-05-03",
@@ -18,33 +18,33 @@
     "slots": [
       {
         "hour": "19",
-        "expected": 102,
-        "baseline": 141,
+        "expected": 103,
+        "baseline": 140,
         "ratio": 0.7,
         "level": "relaxed",
-        "message": "102명, 평소의 0.7배예요",
+        "message": "103명, 평소의 0.7배예요",
         "recommended": true,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "20",
-        "expected": 92,
-        "baseline": 99,
+        "expected": 91,
+        "baseline": 98,
         "ratio": 0.9,
         "level": "normal",
-        "message": "92명, 평소와 비슷해요",
+        "message": "91명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "21",
-        "expected": 120,
+        "expected": 121,
         "baseline": 93,
         "ratio": 1.3,
         "level": "normal",
-        "message": "120명, 평소의 1.3배예요",
+        "message": "121명, 평소의 1.3배예요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"

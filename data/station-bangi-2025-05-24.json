@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "station_id": "bangi",
     "date": "2025-05-24",
@@ -14,12 +14,12 @@
       "highlight": "21시대",
       "text": "에 타기 좋아요"
     },
-    "description": "공연이 끝나는 21시대엔 평소와 비슷하게 탈 거예요.\n22시대엔 349명으로 줄어요.",
+    "description": "공연이 끝나는 21시대엔 평소와 비슷하게 탈 거예요.\n22시대엔 348명으로 줄어요.",
     "slots": [
       {
         "hour": "19",
         "expected": 205,
-        "baseline": 404,
+        "baseline": 403,
         "ratio": 0.5,
         "level": "relaxed",
         "message": "205명, 평소의 0.5배예요",
@@ -29,33 +29,33 @@
       },
       {
         "hour": "20",
-        "expected": 222,
+        "expected": 218,
         "baseline": 341,
-        "ratio": 0.7,
+        "ratio": 0.6,
         "level": "relaxed",
-        "message": "222명, 평소의 0.7배예요",
+        "message": "218명, 평소의 0.6배예요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "21",
-        "expected": 391,
-        "baseline": 416,
+        "expected": 394,
+        "baseline": 417,
         "ratio": 0.9,
         "level": "normal",
-        "message": "391명, 평소와 비슷해요",
+        "message": "394명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "22",
-        "expected": 349,
-        "baseline": 430,
+        "expected": 348,
+        "baseline": 428,
         "ratio": 0.8,
         "level": "normal",
-        "message": "349명, 평소의 0.8배예요",
+        "message": "348명, 평소의 0.8배예요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"

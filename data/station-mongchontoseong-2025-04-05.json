@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "station_id": "mongchontoseong",
     "date": "2025-04-05",
@@ -18,44 +18,44 @@
     "slots": [
       {
         "hour": "19",
-        "expected": 326,
+        "expected": 325,
         "baseline": 427,
         "ratio": 0.8,
         "level": "relaxed",
-        "message": "326명, 평소의 0.8배예요",
+        "message": "325명, 평소의 0.8배예요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "20",
-        "expected": 272,
-        "baseline": 319,
-        "ratio": 0.9,
+        "expected": 268,
+        "baseline": 320,
+        "ratio": 0.8,
         "level": "normal",
-        "message": "272명, 평소와 비슷해요",
+        "message": "268명, 평소의 0.8배예요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "21",
-        "expected": 331,
-        "baseline": 330,
+        "expected": 329,
+        "baseline": 328,
         "ratio": 1.0,
         "level": "normal",
-        "message": "331명, 평소와 비슷해요",
+        "message": "329명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "22",
-        "expected": 152,
+        "expected": 155,
         "baseline": 251,
         "ratio": 0.6,
         "level": "relaxed",
-        "message": "152명, 평소의 0.6배예요",
+        "message": "155명, 평소의 0.6배예요",
         "recommended": true,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"

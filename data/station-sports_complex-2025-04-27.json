@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "station_id": "sports_complex",
     "date": "2025-04-27",
@@ -14,59 +14,59 @@
       "highlight": "19시대",
       "text": "에 타기 좋아요"
     },
-    "description": "공연이 끝나는 19시대엔 평소와 비슷하게 탈 거예요.\n20시대엔 464명으로 줄어요.",
+    "description": "공연이 끝나는 19시대엔 평소와 비슷하게 탈 거예요.\n20시대엔 470명으로 줄어요.",
     "slots": [
       {
         "hour": "19",
-        "expected": 641,
-        "baseline": 627,
+        "expected": 639,
+        "baseline": 626,
         "ratio": 1.0,
         "level": "normal",
-        "message": "641명, 평소와 비슷해요",
+        "message": "639명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "20",
-        "expected": 464,
-        "baseline": 477,
+        "expected": 470,
+        "baseline": 484,
         "ratio": 1.0,
         "level": "normal",
-        "message": "464명, 평소와 비슷해요",
+        "message": "470명, 평소와 비슷해요",
         "recommended": true,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "21",
-        "expected": 521,
-        "baseline": 524,
+        "expected": 522,
+        "baseline": 525,
         "ratio": 1.0,
         "level": "normal",
-        "message": "521명, 평소와 비슷해요",
+        "message": "522명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "22",
-        "expected": 322,
-        "baseline": 322,
+        "expected": 323,
+        "baseline": 323,
         "ratio": 1.0,
         "level": "normal",
-        "message": "322명, 평소와 비슷해요",
+        "message": "323명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "23",
-        "expected": 138,
-        "baseline": 138,
+        "expected": 140,
+        "baseline": 140,
         "ratio": 1.0,
         "level": "normal",
-        "message": "138명, 평소와 비슷해요",
+        "message": "140명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"

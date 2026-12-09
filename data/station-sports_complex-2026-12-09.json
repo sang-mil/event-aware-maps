@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "station_id": "sports_complex",
     "date": "2026-12-09",
@@ -40,11 +40,11 @@
       },
       {
         "hour": "21",
-        "expected": 2353,
+        "expected": 2352,
         "baseline": 2338,
         "ratio": 1.0,
         "level": "normal",
-        "message": "2,353명, 평소와 비슷해요",
+        "message": "2,352명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": true,
         "baseline_basis": "same_weekday"

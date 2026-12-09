@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "condition_label": {
       "to_name": null,
@@ -100,13 +100,13 @@
             "distance_m": 1062
           }
         },
-        "share": 0.58,
+        "share": 0.57,
         "share_by_venue": {
           "grass_88": 0.99,
           "kspo_dome": 0.99,
-          "muse_live": 0.58,
-          "olympic_hall": 0.58,
-          "ticketlink_live_arena": 0.58,
+          "muse_live": 0.57,
+          "olympic_hall": 0.57,
+          "ticketlink_live_arena": 0.57,
           "woori_art_hall": 0.99
         },
         "uncertain": false
@@ -149,13 +149,13 @@
             "distance_m": 1062
           }
         },
-        "share": 0.0,
+        "share": 0.01,
         "share_by_venue": {
           "grass_88": 0.01,
           "kspo_dome": 0.01,
-          "muse_live": 0.0,
-          "olympic_hall": 0.0,
-          "ticketlink_live_arena": 0.0,
+          "muse_live": 0.01,
+          "olympic_hall": 0.01,
+          "ticketlink_live_arena": 0.01,
           "woori_art_hall": 0.01
         },
         "uncertain": false

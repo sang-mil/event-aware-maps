@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "station_id": "hanseong_baekje",
     "date": "2025-05-16",
@@ -30,7 +30,7 @@
       {
         "hour": "20",
         "expected": 54,
-        "baseline": 100,
+        "baseline": 99,
         "ratio": 0.5,
         "level": "relaxed",
         "message": "54명, 평소의 0.5배예요",
@@ -52,7 +52,7 @@
       {
         "hour": "22",
         "expected": 99,
-        "baseline": 71,
+        "baseline": 72,
         "ratio": 1.4,
         "level": "normal",
         "message": "99명, 평소의 1.4배예요",

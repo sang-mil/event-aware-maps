@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "station_id": "olympic_park",
     "date": "2025-04-13",
@@ -20,7 +20,7 @@
         "level": "normal",
         "walk_min": 18,
         "transfer_note": "같은 5호선이라 갈아타지 않아요",
-        "message": "351명, 평소와 비슷해요",
+        "message": "352명, 평소와 비슷해요",
         "uncertain": false
       },
       {
@@ -28,7 +28,7 @@
         "level": "normal",
         "walk_min": 30,
         "transfer_note": "같은 9호선이라 갈아타지 않아요",
-        "message": "113명, 평소와 비슷해요",
+        "message": "112명, 평소와 비슷해요",
         "uncertain": false
       }
     ],
@@ -39,48 +39,48 @@
       "highlight": "22시대",
       "text": "에 타면 덜 붐벼요"
     },
-    "description": "공연이 끝나는 20시대엔 평소의 7.8배가 탈 거예요.\n21시대엔 585명으로 줄어요.",
+    "description": "공연이 끝나는 20시대엔 평소의 7.9배가 탈 거예요.\n21시대엔 584명으로 줄어요.",
     "slots": [
       {
         "hour": "19",
-        "expected": 1949,
-        "baseline": 449,
+        "expected": 1951,
+        "baseline": 452,
         "ratio": 4.3,
         "level": "crowded",
-        "message": "1,949명, 평소의 4.3배예요",
+        "message": "1,951명, 평소의 4.3배예요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "20",
-        "expected": 2648,
-        "baseline": 338,
-        "ratio": 7.8,
+        "expected": 2647,
+        "baseline": 336,
+        "ratio": 7.9,
         "level": "crowded",
-        "message": "2,648명, 평소의 7.8배예요",
+        "message": "2,647명, 평소의 7.9배예요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "21",
-        "expected": 585,
-        "baseline": 284,
+        "expected": 584,
+        "baseline": 281,
         "ratio": 2.1,
         "level": "crowded",
-        "message": "585명, 평소의 2.1배예요",
+        "message": "584명, 평소의 2.1배예요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "22",
-        "expected": 206,
-        "baseline": 206,
+        "expected": 204,
+        "baseline": 204,
         "ratio": 1.0,
         "level": "normal",
-        "message": "206명, 평소와 비슷해요",
+        "message": "204명, 평소와 비슷해요",
         "recommended": true,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"

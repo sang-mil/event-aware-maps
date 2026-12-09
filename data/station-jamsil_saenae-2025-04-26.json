@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "station_id": "jamsil_saenae",
     "date": "2025-04-26",
@@ -18,22 +18,22 @@
     "slots": [
       {
         "hour": "19",
-        "expected": 1134,
-        "baseline": 1165,
+        "expected": 1133,
+        "baseline": 1164,
         "ratio": 1.0,
         "level": "normal",
-        "message": "1,134명, 평소와 비슷해요",
+        "message": "1,133명, 평소와 비슷해요",
         "recommended": true,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "20",
-        "expected": 979,
+        "expected": 977,
         "baseline": 964,
         "ratio": 1.0,
         "level": "normal",
-        "message": "979명, 평소와 비슷해요",
+        "message": "977명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
@@ -41,7 +41,7 @@
       {
         "hour": "21",
         "expected": 971,
-        "baseline": 934,
+        "baseline": 935,
         "ratio": 1.0,
         "level": "normal",
         "message": "971명, 평소와 비슷해요",
@@ -51,22 +51,22 @@
       },
       {
         "hour": "22",
-        "expected": 836,
-        "baseline": 830,
+        "expected": 839,
+        "baseline": 833,
         "ratio": 1.0,
         "level": "normal",
-        "message": "836명, 평소와 비슷해요",
+        "message": "839명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "23",
-        "expected": 394,
-        "baseline": 394,
+        "expected": 398,
+        "baseline": 398,
         "ratio": 1.0,
         "level": "normal",
-        "message": "394명, 평소와 비슷해요",
+        "message": "398명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"

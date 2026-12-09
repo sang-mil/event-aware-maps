@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "station_id": "sports_complex",
     "date": "2025-05-16",
@@ -14,7 +14,7 @@
       "highlight": "22시대",
       "text": "에 타기 좋아요"
     },
-    "description": "공연이 끝나는 22시대엔 평소의 1.3배가 탈 거예요.\n23시대엔 그 절반 정도로 줄어요.",
+    "description": "공연이 끝나는 22시대엔 평소의 1.2배가 탈 거예요.\n23시대엔 그 절반 정도로 줄어요.",
     "slots": [
       {
         "hour": "19",
@@ -29,44 +29,44 @@
       },
       {
         "hour": "20",
-        "expected": 327,
-        "baseline": 502,
-        "ratio": 0.7,
+        "expected": 317,
+        "baseline": 508,
+        "ratio": 0.6,
         "level": "relaxed",
-        "message": "327명, 평소의 0.7배예요",
+        "message": "317명, 평소의 0.6배예요",
         "recommended": true,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "21",
-        "expected": 472,
-        "baseline": 525,
+        "expected": 465,
+        "baseline": 530,
         "ratio": 0.9,
         "level": "normal",
-        "message": "472명, 평소와 비슷해요",
+        "message": "465명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "22",
-        "expected": 420,
-        "baseline": 327,
-        "ratio": 1.3,
+        "expected": 412,
+        "baseline": 330,
+        "ratio": 1.2,
         "level": "normal",
-        "message": "420명, 평소의 1.3배예요",
+        "message": "412명, 평소의 1.2배예요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "23",
-        "expected": 193,
-        "baseline": 143,
-        "ratio": 1.4,
+        "expected": 188,
+        "baseline": 145,
+        "ratio": 1.3,
         "level": "normal",
-        "message": "193명, 평소의 1.4배예요",
+        "message": "188명, 평소의 1.3배예요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"

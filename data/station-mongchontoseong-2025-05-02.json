@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "station_id": "mongchontoseong",
     "date": "2025-05-02",
@@ -14,26 +14,26 @@
       "highlight": "22시대",
       "text": "에 타기 좋아요"
     },
-    "description": "공연이 끝나는 22시대엔 평소와 비슷하게 탈 거예요.\n23시대엔 102명으로 줄어요.",
+    "description": "공연이 끝나는 22시대엔 평소와 비슷하게 탈 거예요.\n23시대엔 103명으로 줄어요.",
     "slots": [
       {
         "hour": "19",
-        "expected": 431,
-        "baseline": 431,
+        "expected": 432,
+        "baseline": 432,
         "ratio": 1.0,
         "level": "normal",
-        "message": "431명, 평소와 비슷해요",
+        "message": "432명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "20",
-        "expected": 294,
+        "expected": 295,
         "baseline": 324,
         "ratio": 0.9,
         "level": "normal",
-        "message": "294명, 평소와 비슷해요",
+        "message": "295명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
@@ -62,11 +62,11 @@
       },
       {
         "hour": "23",
-        "expected": 102,
-        "baseline": 115,
+        "expected": 103,
+        "baseline": 116,
         "ratio": 0.9,
         "level": "normal",
-        "message": "102명, 평소와 비슷해요",
+        "message": "103명, 평소와 비슷해요",
         "recommended": true,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "station_id": "bangi",
     "date": "2025-09-20",
@@ -51,11 +51,11 @@
       },
       {
         "hour": "22",
-        "expected": 410,
-        "baseline": 432,
+        "expected": 411,
+        "baseline": 433,
         "ratio": 0.9,
         "level": "normal",
-        "message": "410명, 평소와 비슷해요",
+        "message": "411명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"

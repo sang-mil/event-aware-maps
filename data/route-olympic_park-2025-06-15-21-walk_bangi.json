@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "option_id": "walk_bangi",
     "board_station_id": "bangi",
@@ -39,14 +39,14 @@
       "items": [
         {
           "station_id": "olympic_park",
-          "expected": 1561
+          "expected": 1562
         },
         {
           "station_id": "bangi",
           "expected": 327
         }
       ],
-      "note": "21시대 예상: 올림픽공원역 1,561명, 방이역 327명"
+      "note": "21시대 예상: 올림픽공원역 1,562명, 방이역 327명"
     },
     "map_links": null,
     "walk_by_venue": {

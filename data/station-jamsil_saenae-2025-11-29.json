@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "station_id": "jamsil_saenae",
     "date": "2025-11-29",
@@ -14,7 +14,7 @@
       "highlight": "20시대",
       "text": "에 타기 좋아요"
     },
-    "description": "20시대엔 평소와 비슷하게 탈 거예요.\n21시대엔 933명으로 비슷해요.",
+    "description": "20시대엔 평소와 비슷하게 탈 거예요.\n21시대엔 934명으로 비슷해요.",
     "slots": [
       {
         "hour": "19",
@@ -40,11 +40,11 @@
       },
       {
         "hour": "21",
-        "expected": 933,
-        "baseline": 933,
+        "expected": 934,
+        "baseline": 934,
         "ratio": 1.0,
         "level": "normal",
-        "message": "933명, 평소와 비슷해요",
+        "message": "934명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"

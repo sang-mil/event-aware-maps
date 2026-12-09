@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "condition_label": {
       "to_name": null,
@@ -71,9 +71,9 @@
         "station_id": "olympic_park",
         "board_hour": "22",
         "walk_min": null,
-        "expected": 201,
+        "expected": 198,
         "level": "normal",
-        "compare_message": "201명, 평소와 비슷해요",
+        "compare_message": "198명, 평소와 비슷해요",
         "walk_by_venue": {
           "kspo_dome": {
             "walk_min": 12,
@@ -120,9 +120,9 @@
         "station_id": "olympic_park",
         "board_hour": "21",
         "walk_min": null,
-        "expected": 652,
+        "expected": 657,
         "level": "crowded",
-        "compare_message": "652명, 평소의 2.3배예요",
+        "compare_message": "657명, 평소의 2.4배예요",
         "walk_by_venue": {
           "kspo_dome": {
             "walk_min": 12,

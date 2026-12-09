@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "id": "evt_20261211_pf293285_1930",
     "type": "show",
@@ -26,7 +26,7 @@
           {
             "station_id": "olympic_park",
             "level": "crowded",
-            "message": "1,352명, 평소의 4.1배예요",
+            "message": "1,355명, 평소의 4.1배예요",
             "walk_min": 13,
             "uncertain": false
           },
@@ -45,14 +45,14 @@
           {
             "station_id": "olympic_park",
             "level": "crowded",
-            "message": "395명, 평소의 1.6배예요",
+            "message": "381명, 평소의 1.6배예요",
             "walk_min": 13,
             "uncertain": false
           },
           {
             "station_id": "bangi",
             "level": "normal",
-            "message": "419명, 평소와 비슷해요",
+            "message": "418명, 평소와 비슷해요",
             "walk_min": 23,
             "uncertain": false
           }
@@ -84,6 +84,15 @@
         "venue_id": "charlotte_theater",
         "start_at": "2026-12-11T19:30:00+09:00",
         "end_at": "2026-12-11T21:45:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20261211_pf301446_1930",
+        "title": "더 베스트 오브 라흐마니노프 with 일리야 라쉬코프스키 & 세르게이 타라소프",
+        "venue_id": "lotte_concert_hall",
+        "start_at": "2026-12-11T19:30:00+09:00",
+        "end_at": "2026-12-11T22:00:00+09:00",
         "end_at_source": "estimated",
         "type": "show"
       }

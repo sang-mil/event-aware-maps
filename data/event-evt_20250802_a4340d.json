@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "id": "evt_20250802_a4340d",
     "type": "show",
@@ -26,14 +26,14 @@
           {
             "station_id": "olympic_park",
             "level": "crowded",
-            "message": "4,308명, 평소의 13.1배예요",
+            "message": "4,307명, 평소의 13.1배예요",
             "walk_min": null,
             "uncertain": false
           },
           {
             "station_id": "bangi",
             "level": "relaxed",
-            "message": "308명, 평소의 0.7배예요",
+            "message": "302명, 평소의 0.7배예요",
             "walk_min": null,
             "uncertain": false
           }
@@ -45,14 +45,14 @@
           {
             "station_id": "olympic_park",
             "level": "crowded",
-            "message": "765명, 평소의 3.2배예요",
+            "message": "764명, 평소의 3.2배예요",
             "walk_min": null,
             "uncertain": false
           },
           {
             "station_id": "bangi",
             "level": "normal",
-            "message": "388명, 평소와 비슷해요",
+            "message": "392명, 평소와 비슷해요",
             "walk_min": null,
             "uncertain": false
           }

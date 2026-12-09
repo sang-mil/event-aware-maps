@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "station_id": "sports_complex",
     "date": "2026-12-11",
@@ -14,7 +14,7 @@
       "highlight": "21시대",
       "text": "에 타기 좋아요"
     },
-    "description": "공연이 끝나는 21시대엔 평소와 비슷하게 탈 거예요.\n22시대엔 434명으로 줄어요.",
+    "description": "공연이 끝나는 21시대엔 평소와 비슷하게 탈 거예요.\n22시대엔 433명으로 줄어요.",
     "slots": [
       {
         "hour": "19",
@@ -29,33 +29,33 @@
       },
       {
         "hour": "20",
-        "expected": 682,
+        "expected": 681,
         "baseline": 674,
         "ratio": 1.0,
         "level": "normal",
-        "message": "682명, 평소와 비슷해요",
+        "message": "681명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": true,
         "baseline_basis": "same_weekday"
       },
       {
         "hour": "21",
-        "expected": 1114,
-        "baseline": 1056,
+        "expected": 1113,
+        "baseline": 1058,
         "ratio": 1.1,
         "level": "normal",
-        "message": "1,114명, 평소와 비슷해요",
+        "message": "1,113명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": true,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "22",
-        "expected": 434,
+        "expected": 433,
         "baseline": 370,
         "ratio": 1.2,
         "level": "normal",
-        "message": "434명, 평소의 1.2배예요",
+        "message": "433명, 평소의 1.2배예요",
         "recommended": false,
         "uncertain": true,
         "baseline_basis": "weekday_fallback"
@@ -68,7 +68,7 @@
         "level": "normal",
         "message": "159명, 평소와 비슷해요",
         "recommended": false,
-        "uncertain": false,
+        "uncertain": true,
         "baseline_basis": "weekday_fallback"
       }
     ]

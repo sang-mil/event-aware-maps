@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "id": "evt_20261226_pf292160_1400",
     "type": "show",
@@ -64,6 +64,15 @@
         "start_at": "2026-12-26T17:00:00+09:00",
         "end_at": "2026-12-26T19:00:00+09:00",
         "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20261226_pf302732_1700",
+        "title": "박진영 콘서트: WET",
+        "venue_id": "olympic_hall",
+        "start_at": "2026-12-26T17:00:00+09:00",
+        "end_at": null,
+        "end_at_source": null,
         "type": "show"
       },
       {

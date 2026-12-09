@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "station_id": "olympic_park",
     "date": "2025-05-02",
@@ -20,7 +20,7 @@
         "level": "normal",
         "walk_min": 18,
         "transfer_note": "같은 5호선이라 갈아타지 않아요",
-        "message": "419명, 평소와 비슷해요",
+        "message": "418명, 평소와 비슷해요",
         "uncertain": false
       },
       {
@@ -43,44 +43,44 @@
     "slots": [
       {
         "hour": "19",
-        "expected": 466,
-        "baseline": 466,
+        "expected": 468,
+        "baseline": 468,
         "ratio": 1.0,
         "level": "normal",
-        "message": "466명, 평소와 비슷해요",
+        "message": "468명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "20",
-        "expected": 337,
-        "baseline": 365,
+        "expected": 335,
+        "baseline": 362,
         "ratio": 0.9,
         "level": "normal",
-        "message": "337명, 평소와 비슷해요",
+        "message": "335명, 평소와 비슷해요",
         "recommended": true,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "21",
-        "expected": 520,
-        "baseline": 300,
+        "expected": 521,
+        "baseline": 301,
         "ratio": 1.7,
         "level": "crowded",
-        "message": "520명, 평소의 1.7배예요",
+        "message": "521명, 평소의 1.7배예요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "22",
-        "expected": 779,
+        "expected": 781,
         "baseline": 224,
         "ratio": 3.5,
         "level": "crowded",
-        "message": "779명, 평소의 3.5배예요",
+        "message": "781명, 평소의 3.5배예요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"

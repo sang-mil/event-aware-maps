@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "condition_label": {
       "to_name": null,
@@ -71,9 +71,9 @@
         "station_id": "olympic_park",
         "board_hour": "23",
         "walk_min": null,
-        "expected": 505,
+        "expected": 504,
         "level": "crowded",
-        "compare_message": "505명, 평소의 6.9배예요",
+        "compare_message": "504명, 평소의 6.9배예요",
         "walk_by_venue": {
           "kspo_dome": {
             "walk_min": 12,
@@ -102,12 +102,12 @@
         },
         "share": 0.0,
         "share_by_venue": {
-          "grass_88": 0.62,
-          "kspo_dome": 0.62,
+          "grass_88": 0.63,
+          "kspo_dome": 0.63,
           "muse_live": 0.0,
           "olympic_hall": 0.0,
           "ticketlink_live_arena": 0.0,
-          "woori_art_hall": 0.62
+          "woori_art_hall": 0.63
         },
         "uncertain": false
       },
@@ -120,9 +120,9 @@
         "station_id": "olympic_park",
         "board_hour": "22",
         "walk_min": null,
-        "expected": 2797,
+        "expected": 2799,
         "level": "crowded",
-        "compare_message": "2,797명, 평소의 11.5배예요",
+        "compare_message": "2,799명, 평소의 11.5배예요",
         "walk_by_venue": {
           "kspo_dome": {
             "walk_min": 12,
@@ -151,12 +151,12 @@
         },
         "share": 0.0,
         "share_by_venue": {
-          "grass_88": 0.38,
-          "kspo_dome": 0.38,
+          "grass_88": 0.37,
+          "kspo_dome": 0.37,
           "muse_live": 0.0,
           "olympic_hall": 0.0,
           "ticketlink_live_arena": 0.0,
-          "woori_art_hall": 0.38
+          "woori_art_hall": 0.37
         },
         "uncertain": false
       }

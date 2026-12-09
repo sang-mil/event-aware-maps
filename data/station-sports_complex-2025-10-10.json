@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "station_id": "sports_complex",
     "date": "2025-10-10",
@@ -14,7 +14,7 @@
       "highlight": "22시대",
       "text": "에 타기 좋아요"
     },
-    "description": "공연이 끝나는 22시대엔 평소의 1.3배가 탈 거예요.\n23시대엔 300명으로 줄어요.",
+    "description": "공연이 끝나는 22시대엔 평소의 1.3배가 탈 거예요.\n23시대엔 299명으로 줄어요.",
     "slots": [
       {
         "hour": "19",
@@ -40,33 +40,33 @@
       },
       {
         "hour": "21",
-        "expected": 888,
-        "baseline": 904,
+        "expected": 891,
+        "baseline": 906,
         "ratio": 1.0,
         "level": "normal",
-        "message": "888명, 평소와 비슷해요",
+        "message": "891명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "22",
-        "expected": 487,
+        "expected": 486,
         "baseline": 368,
         "ratio": 1.3,
         "level": "normal",
-        "message": "487명, 평소의 1.3배예요",
+        "message": "486명, 평소의 1.3배예요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "23",
-        "expected": 300,
+        "expected": 299,
         "baseline": 163,
         "ratio": 1.8,
         "level": "crowded",
-        "message": "300명, 평소의 1.8배예요",
+        "message": "299명, 평소의 1.8배예요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"

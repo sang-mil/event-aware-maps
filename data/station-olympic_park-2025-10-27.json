@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "station_id": "olympic_park",
     "date": "2025-10-27",
@@ -18,11 +18,11 @@
     "slots": [
       {
         "hour": "19",
-        "expected": 475,
-        "baseline": 475,
+        "expected": 476,
+        "baseline": 476,
         "ratio": 1.0,
         "level": "normal",
-        "message": "475명, 평소와 비슷해요",
+        "message": "476명, 평소와 비슷해요",
         "recommended": true,
         "uncertain": false,
         "baseline_basis": "same_weekday"
@@ -51,22 +51,22 @@
       },
       {
         "hour": "22",
-        "expected": 202,
-        "baseline": 202,
+        "expected": 201,
+        "baseline": 201,
         "ratio": 1.0,
         "level": "normal",
-        "message": "202명, 평소와 비슷해요",
+        "message": "201명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "same_weekday"
       },
       {
         "hour": "23",
-        "expected": 66,
-        "baseline": 66,
+        "expected": 67,
+        "baseline": 67,
         "ratio": 1.0,
         "level": "normal",
-        "message": "66명, 평소와 비슷해요",
+        "message": "67명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "same_weekday"

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "date": "2026-12-17",
     "events": [
@@ -37,6 +37,22 @@
           "station_id": "olympic_park",
           "level": "crowded"
         },
+        "linkable": true
+      },
+      {
+        "id": "evt_20261217_pf299383_1930",
+        "type": "show",
+        "title": "한경아르떼필하모닉 송년음악회",
+        "venue_id": "lotte_concert_hall",
+        "area": "jamsil",
+        "date": "2026-12-17",
+        "start_at": "2026-12-17T19:30:00+09:00",
+        "end_at": "2026-12-17T21:30:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": null,
         "linkable": true
       }
     ],

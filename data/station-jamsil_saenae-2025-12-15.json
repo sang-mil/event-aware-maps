@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "station_id": "jamsil_saenae",
     "date": "2025-12-15",
@@ -14,37 +14,37 @@
       "highlight": "20시대",
       "text": "에 타기 좋아요"
     },
-    "description": "20시대엔 평소와 비슷하게 탈 거예요.\n21시대엔 857명으로 줄어요.",
+    "description": "20시대엔 평소와 비슷하게 탈 거예요.\n21시대엔 858명으로 줄어요.",
     "slots": [
       {
         "hour": "19",
-        "expected": 1138,
-        "baseline": 1138,
+        "expected": 1137,
+        "baseline": 1137,
         "ratio": 1.0,
         "level": "normal",
-        "message": "1,138명, 평소와 비슷해요",
+        "message": "1,137명, 평소와 비슷해요",
         "recommended": true,
         "uncertain": false,
         "baseline_basis": "same_weekday"
       },
       {
         "hour": "20",
-        "expected": 933,
-        "baseline": 933,
+        "expected": 932,
+        "baseline": 932,
         "ratio": 1.0,
         "level": "normal",
-        "message": "933명, 평소와 비슷해요",
+        "message": "932명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "same_weekday"
       },
       {
         "hour": "21",
-        "expected": 857,
-        "baseline": 857,
+        "expected": 858,
+        "baseline": 858,
         "ratio": 1.0,
         "level": "normal",
-        "message": "857명, 평소와 비슷해요",
+        "message": "858명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "same_weekday"
@@ -62,11 +62,11 @@
       },
       {
         "hour": "23",
-        "expected": 339,
-        "baseline": 339,
+        "expected": 338,
+        "baseline": 338,
         "ratio": 1.0,
         "level": "normal",
-        "message": "339명, 평소와 비슷해요",
+        "message": "338명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "same_weekday"

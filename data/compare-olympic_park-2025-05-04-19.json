@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "condition_label": {
       "to_name": null,
@@ -22,9 +22,9 @@
         "station_id": "bangi",
         "board_hour": "19",
         "walk_min": null,
-        "expected": 295,
+        "expected": 291,
         "level": "relaxed",
-        "compare_message": "295명, 평소의 0.7배예요",
+        "compare_message": "291명, 평소의 0.7배예요",
         "walk_by_venue": {
           "kspo_dome": {
             "walk_min": 27,
@@ -71,9 +71,9 @@
         "station_id": "olympic_park",
         "board_hour": "19",
         "walk_min": null,
-        "expected": 2577,
+        "expected": 2583,
         "level": "crowded",
-        "compare_message": "2,577명, 평소의 5.5배예요",
+        "compare_message": "2,583명, 평소의 5.5배예요",
         "walk_by_venue": {
           "kspo_dome": {
             "walk_min": 12,
@@ -120,9 +120,9 @@
         "station_id": "olympic_park",
         "board_hour": "20",
         "walk_min": null,
-        "expected": 3923,
+        "expected": 3927,
         "level": "crowded",
-        "compare_message": "3,923명, 평소의 10.7배예요",
+        "compare_message": "3,927명, 평소의 10.8배예요",
         "walk_by_venue": {
           "kspo_dome": {
             "walk_min": 12,

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "station_id": "sports_complex",
     "date": "2025-12-27",
@@ -14,7 +14,7 @@
       "highlight": "20시대",
       "text": "에 타기 좋아요"
     },
-    "description": "20시대엔 평소와 비슷하게 탈 거예요.\n21시대엔 1,063명으로 늘어요.",
+    "description": "20시대엔 평소와 비슷하게 탈 거예요.\n21시대엔 1,067명으로 늘어요.",
     "slots": [
       {
         "hour": "19",
@@ -29,22 +29,22 @@
       },
       {
         "hour": "20",
-        "expected": 537,
-        "baseline": 537,
+        "expected": 536,
+        "baseline": 536,
         "ratio": 1.0,
         "level": "normal",
-        "message": "537명, 평소와 비슷해요",
+        "message": "536명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "21",
-        "expected": 1063,
-        "baseline": 1063,
+        "expected": 1067,
+        "baseline": 1067,
         "ratio": 1.0,
         "level": "normal",
-        "message": "1,063명, 평소와 비슷해요",
+        "message": "1,067명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"

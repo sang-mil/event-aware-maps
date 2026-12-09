@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "station_id": "bangi",
     "date": "2025-11-24",
@@ -14,7 +14,7 @@
       "highlight": "20시대",
       "text": "에 타기 좋아요"
     },
-    "description": "20시대엔 평소와 비슷하게 탈 거예요.\n21시대엔 369명으로 늘어요.",
+    "description": "20시대엔 평소와 비슷하게 탈 거예요.\n21시대엔 370명으로 늘어요.",
     "slots": [
       {
         "hour": "19",
@@ -40,33 +40,33 @@
       },
       {
         "hour": "21",
-        "expected": 369,
-        "baseline": 369,
+        "expected": 370,
+        "baseline": 370,
         "ratio": 1.0,
         "level": "normal",
-        "message": "369명, 평소와 비슷해요",
+        "message": "370명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "same_weekday"
       },
       {
         "hour": "22",
-        "expected": 390,
-        "baseline": 390,
+        "expected": 389,
+        "baseline": 389,
         "ratio": 1.0,
         "level": "normal",
-        "message": "390명, 평소와 비슷해요",
+        "message": "389명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "same_weekday"
       },
       {
         "hour": "23",
-        "expected": 82,
-        "baseline": 82,
+        "expected": 80,
+        "baseline": 80,
         "ratio": 1.0,
         "level": "normal",
-        "message": "82명, 평소와 비슷해요",
+        "message": "80명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "same_weekday"

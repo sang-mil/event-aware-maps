@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "station_id": "olympic_park",
     "date": "2025-07-14",
@@ -14,48 +14,48 @@
       "highlight": "20시대",
       "text": "에 타기 좋아요"
     },
-    "description": "20시대엔 평소와 비슷하게 탈 거예요.\n21시대엔 284명으로 줄어요.",
+    "description": "20시대엔 평소와 비슷하게 탈 거예요.\n21시대엔 279명으로 줄어요.",
     "slots": [
       {
         "hour": "19",
-        "expected": 474,
-        "baseline": 474,
+        "expected": 479,
+        "baseline": 479,
         "ratio": 1.0,
         "level": "normal",
-        "message": "474명, 평소와 비슷해요",
+        "message": "479명, 평소와 비슷해요",
         "recommended": true,
         "uncertain": false,
         "baseline_basis": "same_weekday"
       },
       {
         "hour": "20",
-        "expected": 382,
-        "baseline": 382,
+        "expected": 380,
+        "baseline": 380,
         "ratio": 1.0,
         "level": "normal",
-        "message": "382명, 평소와 비슷해요",
+        "message": "380명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "same_weekday"
       },
       {
         "hour": "21",
-        "expected": 284,
-        "baseline": 284,
+        "expected": 279,
+        "baseline": 279,
         "ratio": 1.0,
         "level": "normal",
-        "message": "284명, 평소와 비슷해요",
+        "message": "279명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "same_weekday"
       },
       {
         "hour": "22",
-        "expected": 214,
-        "baseline": 214,
+        "expected": 212,
+        "baseline": 212,
         "ratio": 1.0,
         "level": "normal",
-        "message": "214명, 평소와 비슷해요",
+        "message": "212명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "same_weekday"

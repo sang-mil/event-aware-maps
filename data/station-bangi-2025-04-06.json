@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "station_id": "bangi",
     "date": "2025-04-06",
@@ -18,22 +18,22 @@
     "slots": [
       {
         "hour": "19",
-        "expected": 332,
-        "baseline": 405,
+        "expected": 331,
+        "baseline": 404,
         "ratio": 0.8,
         "level": "normal",
-        "message": "332명, 평소의 0.8배예요",
+        "message": "331명, 평소의 0.8배예요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "20",
-        "expected": 357,
-        "baseline": 337,
+        "expected": 358,
+        "baseline": 338,
         "ratio": 1.1,
         "level": "normal",
-        "message": "357명, 평소와 비슷해요",
+        "message": "358명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
@@ -51,22 +51,22 @@
       },
       {
         "hour": "22",
-        "expected": 408,
-        "baseline": 408,
+        "expected": 407,
+        "baseline": 407,
         "ratio": 1.0,
         "level": "normal",
-        "message": "408명, 평소와 비슷해요",
+        "message": "407명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "23",
-        "expected": 83,
-        "baseline": 83,
+        "expected": 84,
+        "baseline": 84,
         "ratio": 1.0,
         "level": "normal",
-        "message": "83명, 평소와 비슷해요",
+        "message": "84명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"

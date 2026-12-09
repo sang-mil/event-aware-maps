@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "station_id": "olympic_park",
     "date": "2025-12-07",
@@ -20,7 +20,7 @@
         "level": "normal",
         "walk_min": 34,
         "transfer_note": null,
-        "message": "395명, 평소와 비슷해요",
+        "message": "388명, 평소와 비슷해요",
         "uncertain": false
       },
       {
@@ -28,7 +28,7 @@
         "level": "normal",
         "walk_min": 30,
         "transfer_note": "같은 9호선이라 갈아타지 않아요",
-        "message": "173명, 평소의 1.2배예요",
+        "message": "171명, 평소의 1.2배예요",
         "uncertain": false
       }
     ],
@@ -39,26 +39,26 @@
       "highlight": "22시대",
       "text": "에 타면 덜 붐벼요"
     },
-    "description": "공연이 끝나는 19시대엔 평소의 16.9배가 탈 거예요.\n20시대엔 6,680명으로 줄어요.",
+    "description": "공연이 끝나는 19시대엔 평소의 16.9배가 탈 거예요.\n20시대엔 6,682명으로 줄어요.",
     "slots": [
       {
         "hour": "19",
-        "expected": 8119,
+        "expected": 8122,
         "baseline": 480,
         "ratio": 16.9,
         "level": "crowded",
-        "message": "8,119명, 평소의 16.9배예요",
+        "message": "8,122명, 평소의 16.9배예요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "20",
-        "expected": 6680,
+        "expected": 6682,
         "baseline": 382,
         "ratio": 17.5,
         "level": "crowded",
-        "message": "6,680명, 평소의 17.5배예요",
+        "message": "6,682명, 평소의 17.5배예요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
@@ -87,11 +87,11 @@
       },
       {
         "hour": "23",
-        "expected": 60,
-        "baseline": 60,
+        "expected": 58,
+        "baseline": 58,
         "ratio": 1.0,
         "level": "normal",
-        "message": "60명, 평소와 비슷해요",
+        "message": "58명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "same_weekday"

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "condition_label": {
       "to_name": null,
@@ -22,9 +22,9 @@
         "station_id": "bangi",
         "board_hour": "20",
         "walk_min": null,
-        "expected": 136,
+        "expected": 137,
         "level": "relaxed",
-        "compare_message": "136명, 평소의 0.4배예요",
+        "compare_message": "137명, 평소의 0.4배예요",
         "walk_by_venue": {
           "kspo_dome": {
             "walk_min": 27,
@@ -51,13 +51,13 @@
             "distance_m": 1602
           }
         },
-        "share": 0.5,
+        "share": 0.51,
         "share_by_venue": {
           "grass_88": 0.0,
           "kspo_dome": 0.0,
-          "muse_live": 0.5,
-          "olympic_hall": 0.5,
-          "ticketlink_live_arena": 0.5,
+          "muse_live": 0.51,
+          "olympic_hall": 0.51,
+          "ticketlink_live_arena": 0.51,
           "woori_art_hall": 0.0
         },
         "uncertain": false
@@ -71,9 +71,9 @@
         "station_id": "olympic_park",
         "board_hour": "20",
         "walk_min": null,
-        "expected": 192,
+        "expected": 190,
         "level": "relaxed",
-        "compare_message": "192명, 평소의 0.5배예요",
+        "compare_message": "190명, 평소의 0.5배예요",
         "walk_by_venue": {
           "kspo_dome": {
             "walk_min": 12,
@@ -100,13 +100,13 @@
             "distance_m": 1062
           }
         },
-        "share": 0.5,
+        "share": 0.49,
         "share_by_venue": {
           "grass_88": 1.0,
           "kspo_dome": 1.0,
-          "muse_live": 0.5,
-          "olympic_hall": 0.5,
-          "ticketlink_live_arena": 0.5,
+          "muse_live": 0.49,
+          "olympic_hall": 0.49,
+          "ticketlink_live_arena": 0.49,
           "woori_art_hall": 1.0
         },
         "uncertain": false
@@ -120,9 +120,9 @@
         "station_id": "olympic_park",
         "board_hour": "21",
         "walk_min": null,
-        "expected": 1743,
+        "expected": 1741,
         "level": "crowded",
-        "compare_message": "1,743명, 평소의 5.6배예요",
+        "compare_message": "1,741명, 평소의 5.6배예요",
         "walk_by_venue": {
           "kspo_dome": {
             "walk_min": 12,

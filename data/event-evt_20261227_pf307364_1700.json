@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "id": "evt_20261227_pf307364_1700",
     "type": "show",
@@ -26,7 +26,7 @@
           {
             "station_id": "olympic_park",
             "level": "crowded",
-            "message": "1,851명, 평소의 3.9배예요",
+            "message": "1,811명, 평소의 3.8배예요",
             "walk_min": 10,
             "uncertain": false
           },
@@ -45,7 +45,7 @@
           {
             "station_id": "olympic_park",
             "level": "normal",
-            "message": "522명, 평소의 1.4배예요",
+            "message": "509명, 평소의 1.3배예요",
             "walk_min": 10,
             "uncertain": false
           },

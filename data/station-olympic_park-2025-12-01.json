@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T16:01:18+09:00",
+  "updated_at": "2026-12-09T14:20:40+09:00",
   "data": {
     "station_id": "olympic_park",
     "date": "2025-12-01",
@@ -14,59 +14,59 @@
       "highlight": "20시대",
       "text": "에 타기 좋아요"
     },
-    "description": "20시대엔 평소와 비슷하게 탈 거예요.\n21시대엔 291명으로 줄어요.",
+    "description": "20시대엔 평소와 비슷하게 탈 거예요.\n21시대엔 290명으로 줄어요.",
     "slots": [
       {
         "hour": "19",
-        "expected": 466,
-        "baseline": 466,
+        "expected": 468,
+        "baseline": 468,
         "ratio": 1.0,
         "level": "normal",
-        "message": "466명, 평소와 비슷해요",
+        "message": "468명, 평소와 비슷해요",
         "recommended": true,
         "uncertain": false,
         "baseline_basis": "same_weekday"
       },
       {
         "hour": "20",
-        "expected": 375,
-        "baseline": 375,
+        "expected": 374,
+        "baseline": 374,
         "ratio": 1.0,
         "level": "normal",
-        "message": "375명, 평소와 비슷해요",
+        "message": "374명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "same_weekday"
       },
       {
         "hour": "21",
-        "expected": 291,
-        "baseline": 291,
+        "expected": 290,
+        "baseline": 290,
         "ratio": 1.0,
         "level": "normal",
-        "message": "291명, 평소와 비슷해요",
+        "message": "290명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "same_weekday"
       },
       {
         "hour": "22",
-        "expected": 203,
-        "baseline": 203,
+        "expected": 202,
+        "baseline": 202,
         "ratio": 1.0,
         "level": "normal",
-        "message": "203명, 평소와 비슷해요",
+        "message": "202명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "same_weekday"
       },
       {
         "hour": "23",
-        "expected": 68,
-        "baseline": 68,
+        "expected": 69,
+        "baseline": 69,
         "ratio": 1.0,
         "level": "normal",
-        "message": "68명, 평소와 비슷해요",
+        "message": "69명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "same_weekday"
