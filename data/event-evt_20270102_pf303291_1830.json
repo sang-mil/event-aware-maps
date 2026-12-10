@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-09T14:20:40+09:00",
+  "updated_at": "2026-12-10T18:14:19+09:00",
   "data": {
     "id": "evt_20270102_pf303291_1830",
     "type": "show",
@@ -23,14 +23,14 @@
           {
             "station_id": "sports_complex",
             "level": "normal",
-            "message": "676명, 평소의 1.3배예요",
+            "message": "718명, 평소의 1.4배예요",
             "walk_min": null,
             "uncertain": true
           },
           {
             "station_id": "jamsil_saenae",
             "level": "normal",
-            "message": "1,027명, 평소와 비슷해요",
+            "message": "1,043명, 평소와 비슷해요",
             "walk_min": null,
             "uncertain": true
           }
@@ -42,14 +42,14 @@
           {
             "station_id": "sports_complex",
             "level": "normal",
-            "message": "1,242명, 평소의 1.2배예요",
+            "message": "1,290명, 평소의 1.2배예요",
             "walk_min": null,
             "uncertain": true
           },
           {
             "station_id": "jamsil_saenae",
             "level": "normal",
-            "message": "1,037명, 평소와 비슷해요",
+            "message": "1,063명, 평소와 비슷해요",
             "walk_min": null,
             "uncertain": true
           }
@@ -106,6 +106,15 @@
         "id": "evt_20270102_pf304238_1800",
         "title": "Goodbye, Hello in NELL'S ROOM",
         "venue_id": "jamsil_student_gym",
+        "start_at": "2027-01-02T18:00:00+09:00",
+        "end_at": "2027-01-02T20:00:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20270102_pf308713_1800",
+        "title": "서은광 콘서트: LIGHTS ON [서울]",
+        "venue_id": "olympic_hall",
         "start_at": "2027-01-02T18:00:00+09:00",
         "end_at": "2027-01-02T20:00:00+09:00",
         "end_at_source": "estimated",

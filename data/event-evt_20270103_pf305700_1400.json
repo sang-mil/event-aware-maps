@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-09T14:20:40+09:00",
+  "updated_at": "2026-12-10T18:14:19+09:00",
   "data": {
     "id": "evt_20270103_pf305700_1400",
     "type": "show",
@@ -67,6 +67,15 @@
         "start_at": "2027-01-03T16:00:00+09:00",
         "end_at": null,
         "end_at_source": null,
+        "type": "show"
+      },
+      {
+        "id": "evt_20270103_pf308713_1700",
+        "title": "서은광 콘서트: LIGHTS ON [서울]",
+        "venue_id": "olympic_hall",
+        "start_at": "2027-01-03T17:00:00+09:00",
+        "end_at": "2027-01-03T19:00:00+09:00",
+        "end_at_source": "estimated",
         "type": "show"
       },
       {
