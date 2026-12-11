@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-11T19:48:59+09:00",
+  "data": {
+    "id": "evt_20270109_pf308003_1930",
+    "type": "show",
+    "title": "서울시향 신년 음악회",
+    "venue_id": "lotte_concert_hall",
+    "area": "jamsil",
+    "date": "2027-01-09",
+    "start_at": "2027-01-09T19:30:00+09:00",
+    "end_at": "2027-01-09T21:00:00+09:00",
+    "end_at_source": "estimated",
+    "status": "scheduled",
+    "change": null,
+    "game_state": null,
+    "nearest_station": null,
+    "linkable": true,
+    "after_end": {
+      "end": {
+        "hour_label": "21~22시 예상",
+        "stations": [
+          {
+            "station_id": "sports_complex",
+            "level": "normal",
+            "message": "1,106명, 평소와 비슷해요",
+            "walk_min": null,
+            "uncertain": true
+          },
+          {
+            "station_id": "jamsil_saenae",
+            "level": "normal",
+            "message": "966명, 평소와 비슷해요",
+            "walk_min": null,
+            "uncertain": true
+          }
+        ]
+      },
+      "later": {
+        "hour_label": "22~23시 예상",
+        "stations": [
+          {
+            "station_id": "sports_complex",
+            "level": "normal",
+            "message": "370명, 평소와 비슷해요",
+            "walk_min": null,
+            "uncertain": true
+          },
+          {
+            "station_id": "jamsil_saenae",
+            "level": "normal",
+            "message": "859명, 평소와 비슷해요",
+            "walk_min": null,
+            "uncertain": true
+          }
+        ]
+      }
+    },
+    "same_day": [
+      {
+        "id": "evt_20270109_pf306264_1100",
+        "title": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+        "venue_id": "woori_art_hall",
+        "start_at": "2027-01-09T11:00:00+09:00",
+        "end_at": "2027-01-09T12:10:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20270109_pf292160_1400",
+        "title": "겨울왕국 [서울]",
+        "venue_id": "charlotte_theater",
+        "start_at": "2027-01-09T14:00:00+09:00",
+        "end_at": "2027-01-09T16:15:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20270109_pf306264_1400",
+        "title": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+        "venue_id": "woori_art_hall",
+        "start_at": "2027-01-09T14:00:00+09:00",
+        "end_at": "2027-01-09T15:10:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20270109_pf305700_1400",
+        "title": "폭풍우 치는 밤에",
+        "venue_id": "muse_live",
+        "start_at": "2027-01-09T14:00:00+09:00",
+        "end_at": "2027-01-09T15:10:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20270109_pf306264_1630",
+        "title": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+        "venue_id": "woori_art_hall",
+        "start_at": "2027-01-09T16:30:00+09:00",
+        "end_at": "2027-01-09T17:40:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20270109_pf307132_1800",
+        "title": "손태진 전국투어 콘서트: Bon Voyage [서울]",
+        "venue_id": "olympic_hall",
+        "start_at": "2027-01-09T18:00:00+09:00",
+        "end_at": "2027-01-09T20:30:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20270109_pf292160_1900",
+        "title": "겨울왕국 [서울]",
+        "venue_id": "charlotte_theater",
+        "start_at": "2027-01-09T19:00:00+09:00",
+        "end_at": "2027-01-09T21:15:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      }
+    ],
+    "crossing_note": null
+  }
+}
