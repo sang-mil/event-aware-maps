@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-12T19:55:56+09:00",
+  "data": {
+    "date": "2027-01-10",
+    "events": [
+      {
+        "id": "evt_20270110_pf306264_1100",
+        "type": "show",
+        "title": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+        "venue_id": "woori_art_hall",
+        "area": "olympic_park",
+        "date": "2027-01-10",
+        "start_at": "2027-01-10T11:00:00+09:00",
+        "end_at": "2027-01-10T12:10:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": {
+          "station_id": "olympic_park",
+          "level": "no_data"
+        },
+        "linkable": true
+      },
+      {
+        "id": "evt_20270110_pf306264_1400",
+        "type": "show",
+        "title": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+        "venue_id": "woori_art_hall",
+        "area": "olympic_park",
+        "date": "2027-01-10",
+        "start_at": "2027-01-10T14:00:00+09:00",
+        "end_at": "2027-01-10T15:10:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": {
+          "station_id": "olympic_park",
+          "level": "no_data"
+        },
+        "linkable": true
+      },
+      {
+        "id": "evt_20270110_pf305700_1400",
+        "type": "show",
+        "title": "폭풍우 치는 밤에",
+        "venue_id": "muse_live",
+        "area": "olympic_park",
+        "date": "2027-01-10",
+        "start_at": "2027-01-10T14:00:00+09:00",
+        "end_at": "2027-01-10T15:10:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": {
+          "station_id": "olympic_park",
+          "level": "no_data"
+        },
+        "linkable": true
+      },
+      {
+        "id": "evt_20270110_pf292160_1500",
+        "type": "show",
+        "title": "겨울왕국 [서울]",
+        "venue_id": "charlotte_theater",
+        "area": "jamsil",
+        "date": "2027-01-10",
+        "start_at": "2027-01-10T15:00:00+09:00",
+        "end_at": "2027-01-10T17:15:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": null,
+        "linkable": true
+      },
+      {
+        "id": "evt_20270110_pf307132_1600",
+        "type": "show",
+        "title": "손태진 전국투어 콘서트: Bon Voyage [서울]",
+        "venue_id": "olympic_hall",
+        "area": "olympic_park",
+        "date": "2027-01-10",
+        "start_at": "2027-01-10T16:00:00+09:00",
+        "end_at": "2027-01-10T18:30:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": {
+          "station_id": "olympic_park",
+          "level": "no_data"
+        },
+        "linkable": true
+      }
+    ],
+    "next_event": null
+  }
+}

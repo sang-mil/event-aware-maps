@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-12T19:55:56+09:00",
+  "data": {
+    "station_id": "olympic_park",
+    "date": "2027-01-10",
+    "focus_hour": "19",
+    "alternatives_title": null,
+    "alternatives": [],
+    "notify_hour": null,
+    "no_data": null,
+    "focus_level": "normal",
+    "headline": {
+      "highlight": "19시대",
+      "text": "에 타기 좋아요"
+    },
+    "description": "공연이 끝나는 19시대엔 평소의 1.2배가 탈 거예요.\n20시대엔 378명으로 줄어요.",
+    "slots": [
+      {
+        "hour": "19",
+        "expected": 581,
+        "baseline": 477,
+        "ratio": 1.2,
+        "level": "normal",
+        "message": "581명, 평소의 1.2배예요",
+        "recommended": false,
+        "uncertain": false,
+        "baseline_basis": "weekday_fallback"
+      },
+      {
+        "hour": "20",
+        "expected": 378,
+        "baseline": 378,
+        "ratio": 1.0,
+        "level": "normal",
+        "message": "378명, 평소와 비슷해요",
+        "recommended": true,
+        "uncertain": false,
+        "baseline_basis": "weekday_fallback"
+      },
+      {
+        "hour": "21",
+        "expected": 334,
+        "baseline": 334,
+        "ratio": 1.0,
+        "level": "normal",
+        "message": "334명, 평소와 비슷해요",
+        "recommended": false,
+        "uncertain": false,
+        "baseline_basis": "weekday_fallback"
+      },
+      {
+        "hour": "22",
+        "expected": 242,
+        "baseline": 242,
+        "ratio": 1.0,
+        "level": "normal",
+        "message": "242명, 평소와 비슷해요",
+        "recommended": false,
+        "uncertain": false,
+        "baseline_basis": "weekday_fallback"
+      },
+      {
+        "hour": "23",
+        "expected": 58,
+        "baseline": 58,
+        "ratio": 1.0,
+        "level": "normal",
+        "message": "58명, 평소와 비슷해요",
+        "recommended": false,
+        "uncertain": false,
+        "baseline_basis": "same_weekday"
+      }
+    ]
+  }
+}
