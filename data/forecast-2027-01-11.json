@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-13T18:02:37+09:00",
+  "updated_at": "2026-12-14T18:22:36+09:00",
   "data": {
     "date": "2027-01-11",
     "day_label": "1월 11일 (월)",
-    "has_event": false,
+    "has_event": true,
     "focus_hour": "20",
     "supported_hours": [
       "19",
@@ -15,28 +15,28 @@
     ],
     "summaries": {
       "19": {
-        "highlight": null,
-        "text": "오늘은 큰 공연이 없어\n주변 역이 평소와 비슷할 거예요",
+        "highlight": "19시",
+        "text": "엔 한성백제역이\n가장 덜 붐빌 거예요",
         "best_station_id": "hanseong_baekje"
       },
       "20": {
-        "highlight": null,
-        "text": "오늘은 큰 공연이 없어\n주변 역이 평소와 비슷할 거예요",
+        "highlight": "20시",
+        "text": "엔 한성백제역이\n가장 덜 붐빌 거예요",
         "best_station_id": "hanseong_baekje"
       },
       "21": {
-        "highlight": null,
-        "text": "오늘은 큰 공연이 없어\n주변 역이 평소와 비슷할 거예요",
+        "highlight": "21시",
+        "text": "엔 한성백제역이\n가장 덜 붐빌 거예요",
         "best_station_id": "hanseong_baekje"
       },
       "22": {
-        "highlight": null,
-        "text": "오늘은 큰 공연이 없어\n주변 역이 평소와 비슷할 거예요",
+        "highlight": "22시",
+        "text": "엔 한성백제역이\n가장 덜 붐빌 거예요",
         "best_station_id": "hanseong_baekje"
       },
       "23": {
-        "highlight": null,
-        "text": "오늘은 큰 공연이 없어\n주변 역이 평소와 비슷할 거예요",
+        "highlight": "23시",
+        "text": "엔 한성백제역이\n가장 덜 붐빌 거예요",
         "best_station_id": "hanseong_baekje"
       }
     },
@@ -275,7 +275,7 @@
             "level": "normal",
             "message": "466명, 평소와 비슷해요",
             "recommended": false,
-            "uncertain": false,
+            "uncertain": true,
             "baseline_basis": "same_weekday"
           },
           {
@@ -286,7 +286,7 @@
             "level": "normal",
             "message": "487명, 평소와 비슷해요",
             "recommended": false,
-            "uncertain": false,
+            "uncertain": true,
             "baseline_basis": "same_weekday"
           },
           {
@@ -297,7 +297,7 @@
             "level": "normal",
             "message": "292명, 평소와 비슷해요",
             "recommended": false,
-            "uncertain": false,
+            "uncertain": true,
             "baseline_basis": "same_weekday"
           },
           {
@@ -335,7 +335,7 @@
             "level": "normal",
             "message": "940명, 평소와 비슷해요",
             "recommended": false,
-            "uncertain": false,
+            "uncertain": true,
             "baseline_basis": "same_weekday"
           },
           {
@@ -346,7 +346,7 @@
             "level": "normal",
             "message": "860명, 평소와 비슷해요",
             "recommended": false,
-            "uncertain": false,
+            "uncertain": true,
             "baseline_basis": "same_weekday"
           },
           {
@@ -357,7 +357,7 @@
             "level": "normal",
             "message": "726명, 평소와 비슷해요",
             "recommended": false,
-            "uncertain": false,
+            "uncertain": true,
             "baseline_basis": "same_weekday"
           },
           {

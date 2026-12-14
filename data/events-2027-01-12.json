@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-14T18:22:36+09:00",
+  "data": {
+    "date": "2027-01-12",
+    "events": [
+      {
+        "id": "evt_20270112_pf306264_1100",
+        "type": "show",
+        "title": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+        "venue_id": "woori_art_hall",
+        "area": "olympic_park",
+        "date": "2027-01-12",
+        "start_at": "2027-01-12T11:00:00+09:00",
+        "end_at": "2027-01-12T12:10:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": {
+          "station_id": "olympic_park",
+          "level": "no_data"
+        },
+        "linkable": true
+      },
+      {
+        "id": "evt_20270112_pf306264_1400",
+        "type": "show",
+        "title": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+        "venue_id": "woori_art_hall",
+        "area": "olympic_park",
+        "date": "2027-01-12",
+        "start_at": "2027-01-12T14:00:00+09:00",
+        "end_at": "2027-01-12T15:10:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": {
+          "station_id": "olympic_park",
+          "level": "no_data"
+        },
+        "linkable": true
+      },
+      {
+        "id": "evt_20270112_pf292160_1930",
+        "type": "show",
+        "title": "겨울왕국 [서울]",
+        "venue_id": "charlotte_theater",
+        "area": "jamsil",
+        "date": "2027-01-12",
+        "start_at": "2027-01-12T19:30:00+09:00",
+        "end_at": "2027-01-12T21:45:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": null,
+        "linkable": true
+      }
+    ],
+    "next_event": null
+  }
+}
