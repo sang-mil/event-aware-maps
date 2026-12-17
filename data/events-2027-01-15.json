@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-17T10:44:58+09:00",
+  "data": {
+    "date": "2027-01-15",
+    "events": [
+      {
+        "id": "evt_20270115_pf306264_1100",
+        "type": "show",
+        "title": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+        "venue_id": "woori_art_hall",
+        "area": "olympic_park",
+        "date": "2027-01-15",
+        "start_at": "2027-01-15T11:00:00+09:00",
+        "end_at": "2027-01-15T12:10:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": {
+          "station_id": "olympic_park",
+          "level": "no_data"
+        },
+        "linkable": true
+      },
+      {
+        "id": "evt_20270115_pf306264_1400",
+        "type": "show",
+        "title": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+        "venue_id": "woori_art_hall",
+        "area": "olympic_park",
+        "date": "2027-01-15",
+        "start_at": "2027-01-15T14:00:00+09:00",
+        "end_at": "2027-01-15T15:10:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": {
+          "station_id": "olympic_park",
+          "level": "no_data"
+        },
+        "linkable": true
+      },
+      {
+        "id": "evt_20270115_pf292160_1430",
+        "type": "show",
+        "title": "겨울왕국 [서울]",
+        "venue_id": "charlotte_theater",
+        "area": "jamsil",
+        "date": "2027-01-15",
+        "start_at": "2027-01-15T14:30:00+09:00",
+        "end_at": "2027-01-15T16:45:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": null,
+        "linkable": true
+      },
+      {
+        "id": "evt_20270115_pf308030_1900",
+        "type": "show",
+        "title": "TAEYEON CONCERT: F.L.Y. [서울]",
+        "venue_id": "kspo_dome",
+        "area": "olympic_park",
+        "date": "2027-01-15",
+        "start_at": "2027-01-15T19:00:00+09:00",
+        "end_at": null,
+        "end_at_source": null,
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": {
+          "station_id": "olympic_park",
+          "level": "no_data"
+        },
+        "linkable": true
+      },
+      {
+        "id": "evt_20270115_pf292160_1930",
+        "type": "show",
+        "title": "겨울왕국 [서울]",
+        "venue_id": "charlotte_theater",
+        "area": "jamsil",
+        "date": "2027-01-15",
+        "start_at": "2027-01-15T19:30:00+09:00",
+        "end_at": "2027-01-15T21:45:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": null,
+        "linkable": true
+      },
+      {
+        "id": "evt_20270115_pf308017_1930",
+        "type": "show",
+        "title": "이준호 팬콘서트: Twilight",
+        "venue_id": "ticketlink_live_arena",
+        "area": "olympic_park",
+        "date": "2027-01-15",
+        "start_at": "2027-01-15T19:30:00+09:00",
+        "end_at": "2027-01-15T22:00:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": {
+          "station_id": "olympic_park",
+          "level": "crowded"
+        },
+        "linkable": true
+      },
+      {
+        "id": "evt_20270115_pf306428_2000",
+        "type": "show",
+        "title": "HYUKOH 33 TOUR [서울]",
+        "venue_id": "olympic_hall",
+        "area": "olympic_park",
+        "date": "2027-01-15",
+        "start_at": "2027-01-15T20:00:00+09:00",
+        "end_at": null,
+        "end_at_source": null,
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": {
+          "station_id": "olympic_park",
+          "level": "no_data"
+        },
+        "linkable": true
+      }
+    ],
+    "next_event": null
+  }
+}

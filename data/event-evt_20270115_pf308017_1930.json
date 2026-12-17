@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-17T10:44:58+09:00",
+  "data": {
+    "id": "evt_20270115_pf308017_1930",
+    "type": "show",
+    "title": "이준호 팬콘서트: Twilight",
+    "venue_id": "ticketlink_live_arena",
+    "area": "olympic_park",
+    "date": "2027-01-15",
+    "start_at": "2027-01-15T19:30:00+09:00",
+    "end_at": "2027-01-15T22:00:00+09:00",
+    "end_at_source": "estimated",
+    "status": "scheduled",
+    "change": null,
+    "game_state": null,
+    "nearest_station": {
+      "station_id": "olympic_park",
+      "level": "crowded"
+    },
+    "linkable": true,
+    "after_end": {
+      "end": {
+        "hour_label": "22~23시 예상",
+        "stations": [
+          {
+            "station_id": "olympic_park",
+            "level": "crowded",
+            "message": "1,202명, 평소의 5.0배예요",
+            "walk_min": 10,
+            "uncertain": false
+          },
+          {
+            "station_id": "bangi",
+            "level": "normal",
+            "message": "425명, 평소와 비슷해요",
+            "walk_min": 19,
+            "uncertain": false
+          }
+        ]
+      },
+      "later": {
+        "hour_label": "23~24시 예상",
+        "stations": [
+          {
+            "station_id": "olympic_park",
+            "level": "crowded",
+            "message": "208명, 평소의 2.7배예요",
+            "walk_min": 10,
+            "uncertain": false
+          },
+          {
+            "station_id": "bangi",
+            "level": "normal",
+            "message": "76명, 평소와 비슷해요",
+            "walk_min": 19,
+            "uncertain": false
+          }
+        ]
+      }
+    },
+    "same_day": [
+      {
+        "id": "evt_20270115_pf306264_1100",
+        "title": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+        "venue_id": "woori_art_hall",
+        "start_at": "2027-01-15T11:00:00+09:00",
+        "end_at": "2027-01-15T12:10:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20270115_pf306264_1400",
+        "title": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+        "venue_id": "woori_art_hall",
+        "start_at": "2027-01-15T14:00:00+09:00",
+        "end_at": "2027-01-15T15:10:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20270115_pf292160_1430",
+        "title": "겨울왕국 [서울]",
+        "venue_id": "charlotte_theater",
+        "start_at": "2027-01-15T14:30:00+09:00",
+        "end_at": "2027-01-15T16:45:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20270115_pf308030_1900",
+        "title": "TAEYEON CONCERT: F.L.Y. [서울]",
+        "venue_id": "kspo_dome",
+        "start_at": "2027-01-15T19:00:00+09:00",
+        "end_at": null,
+        "end_at_source": null,
+        "type": "show"
+      },
+      {
+        "id": "evt_20270115_pf292160_1930",
+        "title": "겨울왕국 [서울]",
+        "venue_id": "charlotte_theater",
+        "start_at": "2027-01-15T19:30:00+09:00",
+        "end_at": "2027-01-15T21:45:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20270115_pf306428_2000",
+        "title": "HYUKOH 33 TOUR [서울]",
+        "venue_id": "olympic_hall",
+        "start_at": "2027-01-15T20:00:00+09:00",
+        "end_at": null,
+        "end_at_source": null,
+        "type": "show"
+      }
+    ],
+    "crossing_note": null
+  }
+}
