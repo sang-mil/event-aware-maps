@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-17T10:44:58+09:00",
+  "updated_at": "2026-12-18T09:11:29+09:00",
   "data": {
     "date": "2027-01-10",
     "events": [
@@ -94,6 +94,22 @@
           "station_id": "olympic_park",
           "level": "no_data"
         },
+        "linkable": true
+      },
+      {
+        "id": "evt_20270110_pf309169_1930",
+        "type": "show",
+        "title": "팬텀 포 테너스: 신년음악회",
+        "venue_id": "lotte_concert_hall",
+        "area": "jamsil",
+        "date": "2027-01-10",
+        "start_at": "2027-01-10T19:30:00+09:00",
+        "end_at": "2027-01-10T21:30:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": null,
         "linkable": true
       }
     ],

@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-18T09:11:29+09:00",
+  "data": {
+    "date": "2027-01-16",
+    "events": [
+      {
+        "id": "evt_20270116_pf306264_1100",
+        "type": "show",
+        "title": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+        "venue_id": "woori_art_hall",
+        "area": "olympic_park",
+        "date": "2027-01-16",
+        "start_at": "2027-01-16T11:00:00+09:00",
+        "end_at": "2027-01-16T12:10:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": {
+          "station_id": "olympic_park",
+          "level": "no_data"
+        },
+        "linkable": true
+      },
+      {
+        "id": "evt_20270116_pf292160_1400",
+        "type": "show",
+        "title": "겨울왕국 [서울]",
+        "venue_id": "charlotte_theater",
+        "area": "jamsil",
+        "date": "2027-01-16",
+        "start_at": "2027-01-16T14:00:00+09:00",
+        "end_at": "2027-01-16T16:15:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": null,
+        "linkable": true
+      },
+      {
+        "id": "evt_20270116_pf306264_1400",
+        "type": "show",
+        "title": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+        "venue_id": "woori_art_hall",
+        "area": "olympic_park",
+        "date": "2027-01-16",
+        "start_at": "2027-01-16T14:00:00+09:00",
+        "end_at": "2027-01-16T15:10:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": {
+          "station_id": "olympic_park",
+          "level": "no_data"
+        },
+        "linkable": true
+      },
+      {
+        "id": "evt_20270116_pf305700_1400",
+        "type": "show",
+        "title": "폭풍우 치는 밤에",
+        "venue_id": "muse_live",
+        "area": "olympic_park",
+        "date": "2027-01-16",
+        "start_at": "2027-01-16T14:00:00+09:00",
+        "end_at": "2027-01-16T15:10:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": {
+          "station_id": "olympic_park",
+          "level": "no_data"
+        },
+        "linkable": true
+      },
+      {
+        "id": "evt_20270116_pf306264_1630",
+        "type": "show",
+        "title": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+        "venue_id": "woori_art_hall",
+        "area": "olympic_park",
+        "date": "2027-01-16",
+        "start_at": "2027-01-16T16:30:00+09:00",
+        "end_at": "2027-01-16T17:40:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": {
+          "station_id": "olympic_park",
+          "level": "no_data"
+        },
+        "linkable": true
+      },
+      {
+        "id": "evt_20270116_pf308030_1700",
+        "type": "show",
+        "title": "TAEYEON CONCERT: F.L.Y. [서울]",
+        "venue_id": "kspo_dome",
+        "area": "olympic_park",
+        "date": "2027-01-16",
+        "start_at": "2027-01-16T17:00:00+09:00",
+        "end_at": null,
+        "end_at_source": null,
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": {
+          "station_id": "olympic_park",
+          "level": "no_data"
+        },
+        "linkable": true
+      },
+      {
+        "id": "evt_20270116_pf307171_1700",
+        "type": "show",
+        "title": "이데일리 신년음악회",
+        "venue_id": "lotte_concert_hall",
+        "area": "jamsil",
+        "date": "2027-01-16",
+        "start_at": "2027-01-16T17:00:00+09:00",
+        "end_at": "2027-01-16T19:00:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": null,
+        "linkable": true
+      },
+      {
+        "id": "evt_20270116_pf306428_1800",
+        "type": "show",
+        "title": "HYUKOH 33 TOUR [서울]",
+        "venue_id": "olympic_hall",
+        "area": "olympic_park",
+        "date": "2027-01-16",
+        "start_at": "2027-01-16T18:00:00+09:00",
+        "end_at": null,
+        "end_at_source": null,
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": {
+          "station_id": "olympic_park",
+          "level": "no_data"
+        },
+        "linkable": true
+      },
+      {
+        "id": "evt_20270116_pf308017_1800",
+        "type": "show",
+        "title": "이준호 팬콘서트: Twilight",
+        "venue_id": "ticketlink_live_arena",
+        "area": "olympic_park",
+        "date": "2027-01-16",
+        "start_at": "2027-01-16T18:00:00+09:00",
+        "end_at": "2027-01-16T20:30:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": {
+          "station_id": "olympic_park",
+          "level": "crowded"
+        },
+        "linkable": true
+      },
+      {
+        "id": "evt_20270116_pf292160_1900",
+        "type": "show",
+        "title": "겨울왕국 [서울]",
+        "venue_id": "charlotte_theater",
+        "area": "jamsil",
+        "date": "2027-01-16",
+        "start_at": "2027-01-16T19:00:00+09:00",
+        "end_at": "2027-01-16T21:15:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": null,
+        "linkable": true
+      }
+    ],
+    "next_event": null
+  }
+}

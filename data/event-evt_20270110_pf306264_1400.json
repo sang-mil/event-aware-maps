@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-17T10:44:58+09:00",
+  "updated_at": "2026-12-18T09:11:29+09:00",
   "data": {
     "id": "evt_20270110_pf306264_1400",
     "type": "show",
@@ -75,6 +75,15 @@
         "venue_id": "olympic_hall",
         "start_at": "2027-01-10T16:00:00+09:00",
         "end_at": "2027-01-10T18:30:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20270110_pf309169_1930",
+        "title": "팬텀 포 테너스: 신년음악회",
+        "venue_id": "lotte_concert_hall",
+        "start_at": "2027-01-10T19:30:00+09:00",
+        "end_at": "2027-01-10T21:30:00+09:00",
         "end_at_source": "estimated",
         "type": "show"
       }
