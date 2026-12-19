@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-20T08:45:24+09:00",
+  "data": {
+    "date": "2027-01-18",
+    "events": [
+      {
+        "id": "evt_20270118_pf307427_1930",
+        "type": "show",
+        "title": "조수미 & 빈 요한 슈트라우스 오케스트라 신년음악회 (01.18)",
+        "venue_id": "lotte_concert_hall",
+        "area": "jamsil",
+        "date": "2027-01-18",
+        "start_at": "2027-01-18T19:30:00+09:00",
+        "end_at": "2027-01-18T21:30:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": null,
+        "linkable": true
+      }
+    ],
+    "next_event": null
+  }
+}
