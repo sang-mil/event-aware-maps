@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-22T11:34:25+09:00",
+  "updated_at": "2026-12-23T10:00:43+09:00",
   "data": {
-    "id": "evt_20261222_pf299744_1930",
+    "id": "evt_20270121_pf292160_1930",
     "type": "show",
-    "title": "니콜라이 루간스키 피아노 리사이틀 [서울]",
-    "venue_id": "lotte_concert_hall",
+    "title": "겨울왕국 [서울]",
+    "venue_id": "charlotte_theater",
     "area": "jamsil",
-    "date": "2026-12-22",
-    "start_at": "2026-12-22T19:30:00+09:00",
-    "end_at": "2026-12-22T21:30:00+09:00",
+    "date": "2027-01-21",
+    "start_at": "2027-01-21T19:30:00+09:00",
+    "end_at": "2027-01-21T21:45:00+09:00",
     "end_at_source": "estimated",
     "status": "scheduled",
     "change": null,
@@ -23,14 +23,14 @@
           {
             "station_id": "sports_complex",
             "level": "normal",
-            "message": "1,098명, 평소와 비슷해요",
+            "message": "2,098명, 평소와 비슷해요",
             "walk_min": null,
             "uncertain": true
           },
           {
             "station_id": "jamsil_saenae",
             "level": "normal",
-            "message": "920명, 평소와 비슷해요",
+            "message": "990명, 평소와 비슷해요",
             "walk_min": null,
             "uncertain": true
           }
@@ -42,14 +42,14 @@
           {
             "station_id": "sports_complex",
             "level": "normal",
-            "message": "374명, 평소와 비슷해요",
+            "message": "613명, 평소와 비슷해요",
             "walk_min": null,
             "uncertain": true
           },
           {
             "station_id": "jamsil_saenae",
             "level": "normal",
-            "message": "847명, 평소와 비슷해요",
+            "message": "968명, 평소와 비슷해요",
             "walk_min": null,
             "uncertain": true
           }
@@ -58,20 +58,20 @@
     },
     "same_day": [
       {
-        "id": "evt_20261222_pf306329_1130",
-        "title": "유성민 바이올린 독주회",
-        "venue_id": "lotte_concert_hall",
-        "start_at": "2026-12-22T11:30:00+09:00",
-        "end_at": "2026-12-22T13:00:00+09:00",
+        "id": "evt_20270121_pf306264_1100",
+        "title": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+        "venue_id": "woori_art_hall",
+        "start_at": "2027-01-21T11:00:00+09:00",
+        "end_at": "2027-01-21T12:10:00+09:00",
         "end_at_source": "estimated",
         "type": "show"
       },
       {
-        "id": "evt_20261222_pf292160_1930",
-        "title": "겨울왕국 [서울]",
-        "venue_id": "charlotte_theater",
-        "start_at": "2026-12-22T19:30:00+09:00",
-        "end_at": "2026-12-22T21:45:00+09:00",
+        "id": "evt_20270121_pf306264_1400",
+        "title": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+        "venue_id": "woori_art_hall",
+        "start_at": "2027-01-21T14:00:00+09:00",
+        "end_at": "2027-01-21T15:10:00+09:00",
         "end_at_source": "estimated",
         "type": "show"
       }
