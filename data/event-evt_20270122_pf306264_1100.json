@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-24T10:08:06+09:00",
+  "data": {
+    "id": "evt_20270122_pf306264_1100",
+    "type": "show",
+    "title": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+    "venue_id": "woori_art_hall",
+    "area": "olympic_park",
+    "date": "2027-01-22",
+    "start_at": "2027-01-22T11:00:00+09:00",
+    "end_at": "2027-01-22T12:10:00+09:00",
+    "end_at_source": "estimated",
+    "status": "scheduled",
+    "change": null,
+    "game_state": null,
+    "nearest_station": {
+      "station_id": "olympic_park",
+      "level": "no_data"
+    },
+    "linkable": true,
+    "after_end": {
+      "end": {
+        "hour_label": "12~13시 예상",
+        "stations": [
+          {
+            "station_id": "olympic_park",
+            "level": "no_data",
+            "message": null,
+            "walk_min": 13,
+            "uncertain": false
+          },
+          {
+            "station_id": "bangi",
+            "level": "no_data",
+            "message": null,
+            "walk_min": 23,
+            "uncertain": false
+          }
+        ]
+      },
+      "no_data_message": "12시대는 혼잡 예상 정보가 없어요. 예상은 19~23시만 제공해요."
+    },
+    "same_day": [
+      {
+        "id": "evt_20270122_pf306264_1400",
+        "title": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+        "venue_id": "woori_art_hall",
+        "start_at": "2027-01-22T14:00:00+09:00",
+        "end_at": "2027-01-22T15:10:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20270122_pf292160_1430",
+        "title": "겨울왕국 [서울]",
+        "venue_id": "charlotte_theater",
+        "start_at": "2027-01-22T14:30:00+09:00",
+        "end_at": "2027-01-22T16:45:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20270122_pf292160_1930",
+        "title": "겨울왕국 [서울]",
+        "venue_id": "charlotte_theater",
+        "start_at": "2027-01-22T19:30:00+09:00",
+        "end_at": "2027-01-22T21:45:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20270122_pf302528_2000",
+        "title": "에픽하이 콘서트",
+        "venue_id": "kspo_dome",
+        "start_at": "2027-01-22T20:00:00+09:00",
+        "end_at": "2027-01-22T22:00:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      }
+    ],
+    "crossing_note": null
+  }
+}

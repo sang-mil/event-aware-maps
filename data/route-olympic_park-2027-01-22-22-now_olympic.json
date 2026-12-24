@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-23T10:00:43+09:00",
+  "updated_at": "2026-12-24T10:08:06+09:00",
   "data": {
-    "option_id": "walk_bangi",
-    "board_station_id": "bangi",
+    "option_id": "now_olympic",
+    "board_station_id": "olympic_park",
     "to_station_id": null,
     "walk_min": null,
     "distance_km": null,
     "arrive_at": null,
     "last_train_at": null,
-    "level": "normal",
-    "message": "439명, 평소와 비슷해요",
+    "level": "crowded",
+    "message": "2,996명, 평소의 12.4배예요",
     "steps": [
       {
         "type": "start",
@@ -21,15 +21,15 @@
       },
       {
         "type": "walk",
-        "title": "방이역까지 걷기",
+        "title": "올림픽공원역까지 걷기",
         "detail": null,
         "exit_no": null,
         "direction": null
       },
       {
         "type": "board",
-        "title": "방이역에서 타기",
-        "detail": "5호선",
+        "title": "올림픽공원역에서 타기",
+        "detail": "5·9호선",
         "exit_no": null,
         "direction": null
       }
@@ -39,40 +39,40 @@
       "items": [
         {
           "station_id": "olympic_park",
-          "expected": 293
+          "expected": 2996
         },
         {
           "station_id": "bangi",
-          "expected": 439
+          "expected": 415
         }
       ],
-      "note": "22시대 예상: 올림픽공원역 293명, 방이역 439명"
+      "note": "22시대 예상: 올림픽공원역 2,996명, 방이역 415명"
     },
     "map_links": null,
     "walk_by_venue": {
       "kspo_dome": {
-        "walk_min": 27,
-        "distance_m": 1639
+        "walk_min": 12,
+        "distance_m": 783
       },
       "olympic_hall": {
-        "walk_min": 15,
-        "distance_m": 881
+        "walk_min": 9,
+        "distance_m": 571
       },
       "ticketlink_live_arena": {
-        "walk_min": 19,
-        "distance_m": 1149
+        "walk_min": 10,
+        "distance_m": 607
       },
       "woori_art_hall": {
-        "walk_min": 23,
-        "distance_m": 1363
+        "walk_min": 13,
+        "distance_m": 824
       },
       "muse_live": {
         "walk_min": 14,
-        "distance_m": 813
+        "distance_m": 874
       },
       "grass_88": {
-        "walk_min": 26,
-        "distance_m": 1602
+        "walk_min": 16,
+        "distance_m": 1062
       }
     }
   }

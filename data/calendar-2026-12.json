@@ -1,34 +1,9 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-23T10:00:43+09:00",
+  "updated_at": "2026-12-24T10:08:06+09:00",
   "data": {
     "month": "2026-12",
     "days": [
-      {
-        "date": "2026-12-23",
-        "has_show": true,
-        "has_game": false,
-        "count": 3,
-        "by_venue": {
-          "lotte_concert_hall": {
-            "show": true
-          },
-          "charlotte_theater": {
-            "show": true
-          },
-          "woori_art_hall": {
-            "show": true
-          }
-        },
-        "by_area": {
-          "jamsil": {
-            "show": true
-          },
-          "olympic_park": {
-            "show": true
-          }
-        }
-      },
       {
         "date": "2026-12-24",
         "has_show": true,
