@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-25T10:05:28+09:00",
+  "data": {
+    "id": "evt_20270123_pf302528_1800",
+    "type": "show",
+    "title": "에픽하이 콘서트",
+    "venue_id": "kspo_dome",
+    "area": "olympic_park",
+    "date": "2027-01-23",
+    "start_at": "2027-01-23T18:00:00+09:00",
+    "end_at": "2027-01-23T20:00:00+09:00",
+    "end_at_source": "estimated",
+    "status": "scheduled",
+    "change": null,
+    "game_state": null,
+    "nearest_station": {
+      "station_id": "olympic_park",
+      "level": "crowded"
+    },
+    "linkable": true,
+    "after_end": {
+      "end": {
+        "hour_label": "20~21시 예상",
+        "stations": [
+          {
+            "station_id": "olympic_park",
+            "level": "crowded",
+            "message": "3,132명, 평소의 8.3배예요",
+            "walk_min": 12,
+            "uncertain": false
+          },
+          {
+            "station_id": "bangi",
+            "level": "normal",
+            "message": "321명, 평소와 비슷해요",
+            "walk_min": 27,
+            "uncertain": false
+          }
+        ]
+      },
+      "later": {
+        "hour_label": "21~22시 예상",
+        "stations": [
+          {
+            "station_id": "olympic_park",
+            "level": "crowded",
+            "message": "709명, 평소의 2.1배예요",
+            "walk_min": 12,
+            "uncertain": false
+          },
+          {
+            "station_id": "bangi",
+            "level": "normal",
+            "message": "380명, 평소와 비슷해요",
+            "walk_min": 27,
+            "uncertain": false
+          }
+        ]
+      }
+    },
+    "same_day": [
+      {
+        "id": "evt_20270123_pf306264_1100",
+        "title": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+        "venue_id": "woori_art_hall",
+        "start_at": "2027-01-23T11:00:00+09:00",
+        "end_at": "2027-01-23T12:10:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20270123_pf292160_1400",
+        "title": "겨울왕국 [서울]",
+        "venue_id": "charlotte_theater",
+        "start_at": "2027-01-23T14:00:00+09:00",
+        "end_at": "2027-01-23T16:15:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20270123_pf306264_1400",
+        "title": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+        "venue_id": "woori_art_hall",
+        "start_at": "2027-01-23T14:00:00+09:00",
+        "end_at": "2027-01-23T15:10:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20270123_pf305700_1400",
+        "title": "폭풍우 치는 밤에",
+        "venue_id": "muse_live",
+        "start_at": "2027-01-23T14:00:00+09:00",
+        "end_at": "2027-01-23T15:10:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20270123_pf306264_1630",
+        "title": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+        "venue_id": "woori_art_hall",
+        "start_at": "2027-01-23T16:30:00+09:00",
+        "end_at": "2027-01-23T17:40:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20270123_pf309419_1700",
+        "title": "KC 2st Concert: KOLLECTIVE [서울]",
+        "venue_id": "olympic_hall",
+        "start_at": "2027-01-23T17:00:00+09:00",
+        "end_at": null,
+        "end_at_source": null,
+        "type": "show"
+      },
+      {
+        "id": "evt_20270123_pf292160_1900",
+        "title": "겨울왕국 [서울]",
+        "venue_id": "charlotte_theater",
+        "start_at": "2027-01-23T19:00:00+09:00",
+        "end_at": "2027-01-23T21:15:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20270123_pf308785_1930",
+        "title": "함신익과 심포니 송 마스터즈 시리즈 Ⅰ, 신년 음악회",
+        "venue_id": "lotte_concert_hall",
+        "start_at": "2027-01-23T19:30:00+09:00",
+        "end_at": "2027-01-23T21:15:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      }
+    ],
+    "crossing_note": null
+  }
+}
