@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T10:05:28+09:00",
+  "updated_at": "2026-12-26T09:53:45+09:00",
   "data": {
     "station_id": "sports_complex",
     "date": "2025-04-19",
@@ -18,33 +18,33 @@
     "slots": [
       {
         "hour": "19",
-        "expected": 517,
+        "expected": 522,
         "baseline": 626,
         "ratio": 0.8,
         "level": "normal",
-        "message": "517명, 평소의 0.8배예요",
+        "message": "522명, 평소의 0.8배예요",
         "recommended": true,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "20",
-        "expected": 445,
-        "baseline": 474,
+        "expected": 446,
+        "baseline": 473,
         "ratio": 0.9,
         "level": "normal",
-        "message": "445명, 평소와 비슷해요",
+        "message": "446명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "21",
-        "expected": 529,
-        "baseline": 522,
+        "expected": 526,
+        "baseline": 519,
         "ratio": 1.0,
         "level": "normal",
-        "message": "529명, 평소와 비슷해요",
+        "message": "526명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
@@ -52,7 +52,7 @@
       {
         "hour": "22",
         "expected": 299,
-        "baseline": 322,
+        "baseline": 320,
         "ratio": 0.9,
         "level": "normal",
         "message": "299명, 평소와 비슷해요",
@@ -62,11 +62,11 @@
       },
       {
         "hour": "23",
-        "expected": 136,
-        "baseline": 136,
+        "expected": 135,
+        "baseline": 135,
         "ratio": 1.0,
         "level": "normal",
-        "message": "136명, 평소와 비슷해요",
+        "message": "135명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"

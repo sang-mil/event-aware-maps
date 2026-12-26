@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T10:05:28+09:00",
+  "updated_at": "2026-12-26T09:53:45+09:00",
   "data": {
     "station_id": "jamsil_saenae",
     "date": "2027-01-15",
@@ -40,11 +40,11 @@
       },
       {
         "hour": "21",
-        "expected": 932,
-        "baseline": 940,
+        "expected": 930,
+        "baseline": 938,
         "ratio": 1.0,
         "level": "normal",
-        "message": "932명, 평소와 비슷해요",
+        "message": "930명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": true,
         "baseline_basis": "weekday_fallback"

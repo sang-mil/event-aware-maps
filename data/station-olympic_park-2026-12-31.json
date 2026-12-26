@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T10:05:28+09:00",
+  "updated_at": "2026-12-26T09:53:45+09:00",
   "data": {
     "station_id": "olympic_park",
     "date": "2026-12-31",
@@ -20,7 +20,7 @@
         "level": "normal",
         "walk_min": 34,
         "transfer_note": null,
-        "message": "127명, 평소와 비슷해요",
+        "message": "126명, 평소와 비슷해요",
         "uncertain": false
       }
     ],
@@ -31,15 +31,15 @@
       "highlight": "19시대",
       "text": "에 타면 덜 붐벼요"
     },
-    "description": "공연이 끝나는 23시대엔 평소의 31.3배가 탈 거예요.",
+    "description": "공연이 끝나는 23시대엔 평소의 31.4배가 탈 거예요.",
     "slots": [
       {
         "hour": "19",
-        "expected": 481,
-        "baseline": 486,
+        "expected": 479,
+        "baseline": 484,
         "ratio": 1.0,
         "level": "normal",
-        "message": "481명, 평소와 비슷해요",
+        "message": "479명, 평소와 비슷해요",
         "recommended": true,
         "uncertain": false,
         "baseline_basis": "same_weekday"
@@ -57,11 +57,11 @@
       },
       {
         "hour": "21",
-        "expected": 552,
-        "baseline": 356,
+        "expected": 550,
+        "baseline": 354,
         "ratio": 1.6,
         "level": "crowded",
-        "message": "552명, 평소의 1.6배예요",
+        "message": "550명, 평소의 1.6배예요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "same_weekday"
@@ -69,7 +69,7 @@
       {
         "hour": "22",
         "expected": 818,
-        "baseline": 257,
+        "baseline": 256,
         "ratio": 3.2,
         "level": "crowded",
         "message": "818명, 평소의 3.2배예요",
@@ -79,11 +79,11 @@
       },
       {
         "hour": "23",
-        "expected": 2845,
-        "baseline": 91,
-        "ratio": 31.3,
+        "expected": 2840,
+        "baseline": 90,
+        "ratio": 31.4,
         "level": "crowded",
-        "message": "2,845명, 평소의 31.3배예요",
+        "message": "2,840명, 평소의 31.4배예요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "same_weekday"

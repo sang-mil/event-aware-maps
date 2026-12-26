@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T10:05:28+09:00",
+  "updated_at": "2026-12-26T09:53:45+09:00",
   "data": {
     "date": "2026-12-30",
     "day_label": "12월 30일 (수)",
@@ -329,11 +329,11 @@
           },
           {
             "hour": "20",
-            "expected": 944,
+            "expected": 945,
             "baseline": 946,
             "ratio": 1.0,
             "level": "normal",
-            "message": "944명, 평소와 비슷해요",
+            "message": "945명, 평소와 비슷해요",
             "recommended": false,
             "uncertain": true,
             "baseline_basis": "same_weekday"

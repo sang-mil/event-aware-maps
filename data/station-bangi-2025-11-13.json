@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T10:05:28+09:00",
+  "updated_at": "2026-12-26T09:53:45+09:00",
   "data": {
     "station_id": "bangi",
     "date": "2025-11-13",
@@ -18,22 +18,22 @@
     "slots": [
       {
         "hour": "19",
-        "expected": 404,
-        "baseline": 404,
+        "expected": 403,
+        "baseline": 403,
         "ratio": 1.0,
         "level": "normal",
-        "message": "404명, 평소와 비슷해요",
+        "message": "403명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "same_weekday"
       },
       {
         "hour": "20",
-        "expected": 269,
-        "baseline": 348,
+        "expected": 268,
+        "baseline": 347,
         "ratio": 0.8,
         "level": "relaxed",
-        "message": "269명, 평소의 0.8배예요",
+        "message": "268명, 평소의 0.8배예요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "same_weekday"

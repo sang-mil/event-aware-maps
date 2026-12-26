@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T10:05:28+09:00",
+  "updated_at": "2026-12-26T09:53:45+09:00",
   "data": {
     "id": "evt_20270115_pf306001_1930",
     "type": "show",
@@ -23,14 +23,14 @@
           {
             "station_id": "sports_complex",
             "level": "normal",
-            "message": "1,064명, 평소와 비슷해요",
+            "message": "1,063명, 평소와 비슷해요",
             "walk_min": null,
             "uncertain": true
           },
           {
             "station_id": "jamsil_saenae",
             "level": "normal",
-            "message": "932명, 평소와 비슷해요",
+            "message": "930명, 평소와 비슷해요",
             "walk_min": null,
             "uncertain": true
           }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T10:05:28+09:00",
+  "updated_at": "2026-12-26T09:53:45+09:00",
   "data": {
     "station_id": "mongchontoseong",
     "date": "2025-05-26",
@@ -29,11 +29,11 @@
       },
       {
         "hour": "20",
-        "expected": 328,
-        "baseline": 328,
+        "expected": 327,
+        "baseline": 327,
         "ratio": 1.0,
         "level": "normal",
-        "message": "328명, 평소와 비슷해요",
+        "message": "327명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
@@ -51,25 +51,25 @@
       },
       {
         "hour": "22",
-        "expected": 256,
-        "baseline": 256,
+        "expected": 254,
+        "baseline": 254,
         "ratio": 1.0,
         "level": "normal",
-        "message": "256명, 평소와 비슷해요",
+        "message": "254명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "23",
-        "expected": 116,
-        "baseline": 116,
+        "expected": 102,
+        "baseline": 102,
         "ratio": 1.0,
         "level": "normal",
-        "message": "116명, 평소와 비슷해요",
+        "message": "102명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
-        "baseline_basis": "weekday_fallback"
+        "baseline_basis": "same_weekday"
       }
     ]
   }

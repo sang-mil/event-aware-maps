@@ -1,43 +1,9 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T10:05:28+09:00",
+  "updated_at": "2026-12-26T09:53:45+09:00",
   "data": {
     "month": "2026-12",
     "days": [
-      {
-        "date": "2026-12-25",
-        "has_show": true,
-        "has_game": false,
-        "count": 8,
-        "by_venue": {
-          "charlotte_theater": {
-            "show": true
-          },
-          "lotte_concert_hall": {
-            "show": true
-          },
-          "olympic_hall": {
-            "show": true
-          },
-          "kspo_dome": {
-            "show": true
-          },
-          "ticketlink_live_arena": {
-            "show": true
-          },
-          "woori_art_hall": {
-            "show": true
-          }
-        },
-        "by_area": {
-          "jamsil": {
-            "show": true
-          },
-          "olympic_park": {
-            "show": true
-          }
-        }
-      },
       {
         "date": "2026-12-26",
         "has_show": true,

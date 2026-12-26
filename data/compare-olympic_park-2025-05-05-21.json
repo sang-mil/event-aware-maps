@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T10:05:28+09:00",
+  "updated_at": "2026-12-26T09:53:45+09:00",
   "data": {
     "condition_label": {
       "to_name": null,
@@ -22,9 +22,9 @@
         "station_id": "bangi",
         "board_hour": "21",
         "walk_min": null,
-        "expected": 404,
+        "expected": 403,
         "level": "normal",
-        "compare_message": "404명, 평소와 비슷해요",
+        "compare_message": "403명, 평소와 비슷해요",
         "walk_by_venue": {
           "kspo_dome": {
             "walk_min": 27,
@@ -51,13 +51,13 @@
             "distance_m": 1602
           }
         },
-        "share": 0.54,
+        "share": 0.55,
         "share_by_venue": {
           "grass_88": 0.0,
           "kspo_dome": 0.0,
-          "muse_live": 0.54,
-          "olympic_hall": 0.54,
-          "ticketlink_live_arena": 0.54,
+          "muse_live": 0.55,
+          "olympic_hall": 0.55,
+          "ticketlink_live_arena": 0.55,
           "woori_art_hall": 0.0
         },
         "uncertain": false
@@ -102,12 +102,12 @@
         },
         "share": 0.28,
         "share_by_venue": {
-          "grass_88": 0.61,
-          "kspo_dome": 0.61,
+          "grass_88": 0.62,
+          "kspo_dome": 0.62,
           "muse_live": 0.28,
           "olympic_hall": 0.28,
           "ticketlink_live_arena": 0.28,
-          "woori_art_hall": 0.61
+          "woori_art_hall": 0.62
         },
         "uncertain": false
       },
@@ -120,9 +120,9 @@
         "station_id": "olympic_park",
         "board_hour": "21",
         "walk_min": null,
-        "expected": 380,
+        "expected": 379,
         "level": "normal",
-        "compare_message": "380명, 평소의 1.3배예요",
+        "compare_message": "379명, 평소의 1.3배예요",
         "walk_by_venue": {
           "kspo_dome": {
             "walk_min": 12,
@@ -149,14 +149,14 @@
             "distance_m": 1062
           }
         },
-        "share": 0.18,
+        "share": 0.17,
         "share_by_venue": {
-          "grass_88": 0.39,
-          "kspo_dome": 0.39,
-          "muse_live": 0.18,
-          "olympic_hall": 0.18,
-          "ticketlink_live_arena": 0.18,
-          "woori_art_hall": 0.39
+          "grass_88": 0.38,
+          "kspo_dome": 0.38,
+          "muse_live": 0.17,
+          "olympic_hall": 0.17,
+          "ticketlink_live_arena": 0.17,
+          "woori_art_hall": 0.38
         },
         "uncertain": false
       }

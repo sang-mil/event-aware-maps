@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T10:05:28+09:00",
+  "updated_at": "2026-12-26T09:53:45+09:00",
   "data": {
     "id": "evt_20261231_pf305969_1900",
     "type": "show",
@@ -23,14 +23,14 @@
           {
             "station_id": "sports_complex",
             "level": "normal",
-            "message": "2,087명, 평소와 비슷해요",
+            "message": "2,108명, 평소와 비슷해요",
             "walk_min": null,
             "uncertain": true
           },
           {
             "station_id": "jamsil_saenae",
             "level": "normal",
-            "message": "882명, 평소와 비슷해요",
+            "message": "880명, 평소와 비슷해요",
             "walk_min": null,
             "uncertain": true
           }
@@ -49,7 +49,7 @@
           {
             "station_id": "jamsil_saenae",
             "level": "normal",
-            "message": "954명, 평소와 비슷해요",
+            "message": "955명, 평소와 비슷해요",
             "walk_min": null,
             "uncertain": true
           }

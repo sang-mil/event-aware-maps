@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T10:05:28+09:00",
+  "updated_at": "2026-12-26T09:53:45+09:00",
   "data": {
     "station_id": "olympic_park",
     "date": "2025-12-06",
@@ -20,7 +20,7 @@
         "level": "normal",
         "walk_min": 34,
         "transfer_note": null,
-        "message": "333명, 평소와 비슷해요",
+        "message": "334명, 평소와 비슷해요",
         "uncertain": false
       },
       {
@@ -65,11 +65,11 @@
       },
       {
         "hour": "21",
-        "expected": 6565,
+        "expected": 6560,
         "baseline": 337,
         "ratio": 19.5,
         "level": "crowded",
-        "message": "6,565명, 평소의 19.5배예요",
+        "message": "6,560명, 평소의 19.5배예요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"

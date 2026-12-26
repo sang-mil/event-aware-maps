@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T10:05:28+09:00",
+  "updated_at": "2026-12-26T09:53:45+09:00",
   "data": {
     "station_id": "mongchontoseong",
     "date": "2025-07-18",
@@ -40,22 +40,22 @@
       },
       {
         "hour": "21",
-        "expected": 192,
+        "expected": 193,
         "baseline": 332,
         "ratio": 0.6,
         "level": "relaxed",
-        "message": "192명, 평소의 0.6배예요",
+        "message": "193명, 평소의 0.6배예요",
         "recommended": true,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "22",
-        "expected": 215,
+        "expected": 213,
         "baseline": 264,
         "ratio": 0.8,
         "level": "normal",
-        "message": "215명, 평소의 0.8배예요",
+        "message": "213명, 평소의 0.8배예요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"

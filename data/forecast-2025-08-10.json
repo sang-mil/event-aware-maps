@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T10:05:28+09:00",
+  "updated_at": "2026-12-26T09:53:45+09:00",
   "data": {
     "date": "2025-08-10",
     "day_label": "8월 10일 (일)",
@@ -55,8 +55,8 @@
       ],
       "21": [
         "hanseong_baekje",
-        "mongchontoseong",
         "olympic_park",
+        "mongchontoseong",
         "bangi"
       ],
       "22": [
@@ -100,11 +100,11 @@
           },
           {
             "hour": "21",
-            "expected": 329,
-            "baseline": 329,
+            "expected": 327,
+            "baseline": 327,
             "ratio": 1.0,
             "level": "normal",
-            "message": "329명, 평소와 비슷해요",
+            "message": "327명, 평소와 비슷해요",
             "recommended": true,
             "uncertain": true,
             "baseline_basis": "weekday_fallback"
@@ -198,22 +198,22 @@
         "slots": [
           {
             "hour": "19",
-            "expected": 423,
+            "expected": 422,
             "baseline": 434,
             "ratio": 1.0,
             "level": "normal",
-            "message": "423명, 평소와 비슷해요",
+            "message": "422명, 평소와 비슷해요",
             "recommended": true,
             "uncertain": false,
             "baseline_basis": "weekday_fallback"
           },
           {
             "hour": "20",
-            "expected": 322,
-            "baseline": 330,
+            "expected": 321,
+            "baseline": 328,
             "ratio": 1.0,
             "level": "normal",
-            "message": "322명, 평소와 비슷해요",
+            "message": "321명, 평소와 비슷해요",
             "recommended": false,
             "uncertain": false,
             "baseline_basis": "weekday_fallback"
@@ -231,11 +231,11 @@
           },
           {
             "hour": "22",
-            "expected": 265,
-            "baseline": 265,
+            "expected": 264,
+            "baseline": 264,
             "ratio": 1.0,
             "level": "normal",
-            "message": "265명, 평소와 비슷해요",
+            "message": "264명, 평소와 비슷해요",
             "recommended": false,
             "uncertain": false,
             "baseline_basis": "weekday_fallback"
@@ -280,11 +280,11 @@
           },
           {
             "hour": "21",
-            "expected": 916,
-            "baseline": 916,
+            "expected": 915,
+            "baseline": 915,
             "ratio": 1.0,
             "level": "normal",
-            "message": "916명, 평소와 비슷해요",
+            "message": "915명, 평소와 비슷해요",
             "recommended": true,
             "uncertain": false,
             "baseline_basis": "weekday_fallback"

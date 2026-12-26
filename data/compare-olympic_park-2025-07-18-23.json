@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T10:05:28+09:00",
+  "updated_at": "2026-12-26T09:53:45+09:00",
   "data": {
     "condition_label": {
       "to_name": null,
@@ -73,7 +73,7 @@
         "walk_min": null,
         "expected": 2947,
         "level": "crowded",
-        "compare_message": "2,947명, 평소의 39.6배예요",
+        "compare_message": "2,947명, 평소의 39.8배예요",
         "walk_by_venue": {
           "kspo_dome": {
             "walk_min": 12,

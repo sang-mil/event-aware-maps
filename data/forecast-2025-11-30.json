@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T10:05:28+09:00",
+  "updated_at": "2026-12-26T09:53:45+09:00",
   "data": {
     "date": "2025-11-30",
     "day_label": "11월 30일 (일)",
@@ -171,11 +171,11 @@
           },
           {
             "hour": "22",
-            "expected": 435,
-            "baseline": 435,
+            "expected": 433,
+            "baseline": 433,
             "ratio": 1.0,
             "level": "normal",
-            "message": "435명, 평소와 비슷해요",
+            "message": "433명, 평소와 비슷해요",
             "recommended": false,
             "uncertain": false,
             "baseline_basis": "weekday_fallback"
@@ -198,22 +198,22 @@
         "slots": [
           {
             "hour": "19",
-            "expected": 435,
-            "baseline": 435,
+            "expected": 434,
+            "baseline": 434,
             "ratio": 1.0,
             "level": "normal",
-            "message": "435명, 평소와 비슷해요",
+            "message": "434명, 평소와 비슷해요",
             "recommended": true,
             "uncertain": false,
             "baseline_basis": "weekday_fallback"
           },
           {
             "hour": "20",
-            "expected": 324,
-            "baseline": 324,
+            "expected": 323,
+            "baseline": 323,
             "ratio": 1.0,
             "level": "normal",
-            "message": "324명, 평소와 비슷해요",
+            "message": "323명, 평소와 비슷해요",
             "recommended": false,
             "uncertain": false,
             "baseline_basis": "weekday_fallback"
@@ -231,11 +231,11 @@
           },
           {
             "hour": "22",
-            "expected": 261,
-            "baseline": 261,
+            "expected": 260,
+            "baseline": 260,
             "ratio": 1.0,
             "level": "normal",
-            "message": "261명, 평소와 비슷해요",
+            "message": "260명, 평소와 비슷해요",
             "recommended": false,
             "uncertain": false,
             "baseline_basis": "weekday_fallback"
@@ -280,11 +280,11 @@
           },
           {
             "hour": "21",
-            "expected": 1058,
-            "baseline": 1058,
+            "expected": 1056,
+            "baseline": 1056,
             "ratio": 1.0,
             "level": "normal",
-            "message": "1,058명, 평소와 비슷해요",
+            "message": "1,056명, 평소와 비슷해요",
             "recommended": false,
             "uncertain": false,
             "baseline_basis": "weekday_fallback"
@@ -340,11 +340,11 @@
           },
           {
             "hour": "21",
-            "expected": 934,
-            "baseline": 934,
+            "expected": 933,
+            "baseline": 933,
             "ratio": 1.0,
             "level": "normal",
-            "message": "934명, 평소와 비슷해요",
+            "message": "933명, 평소와 비슷해요",
             "recommended": false,
             "uncertain": false,
             "baseline_basis": "weekday_fallback"

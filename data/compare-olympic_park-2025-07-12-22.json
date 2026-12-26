@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T10:05:28+09:00",
+  "updated_at": "2026-12-26T09:53:45+09:00",
   "data": {
     "condition_label": {
       "to_name": null,
@@ -11,7 +11,7 @@
       "text": "에서 타면 가장 덜 붐빌 거예요"
     },
     "last_train": null,
-    "similar": true,
+    "similar": false,
     "options": [
       {
         "id": "walk_bangi",
@@ -22,9 +22,9 @@
         "station_id": "bangi",
         "board_hour": "22",
         "walk_min": null,
-        "expected": 391,
+        "expected": 389,
         "level": "normal",
-        "compare_message": "391명, 평소와 비슷해요",
+        "compare_message": "389명, 평소와 비슷해요",
         "walk_by_venue": {
           "kspo_dome": {
             "walk_min": 27,
@@ -51,13 +51,13 @@
             "distance_m": 1602
           }
         },
-        "share": 0.87,
+        "share": 0.88,
         "share_by_venue": {
           "grass_88": 0.0,
           "kspo_dome": 0.0,
-          "muse_live": 0.87,
-          "olympic_hall": 0.87,
-          "ticketlink_live_arena": 0.87,
+          "muse_live": 0.88,
+          "olympic_hall": 0.88,
+          "ticketlink_live_arena": 0.88,
           "woori_art_hall": 0.0
         },
         "uncertain": false
@@ -100,13 +100,13 @@
             "distance_m": 1062
           }
         },
-        "share": 0.13,
+        "share": 0.12,
         "share_by_venue": {
           "grass_88": 1.0,
           "kspo_dome": 1.0,
-          "muse_live": 0.13,
-          "olympic_hall": 0.13,
-          "ticketlink_live_arena": 0.13,
+          "muse_live": 0.12,
+          "olympic_hall": 0.12,
+          "ticketlink_live_arena": 0.12,
           "woori_art_hall": 1.0
         },
         "uncertain": false

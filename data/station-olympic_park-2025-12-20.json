@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T10:05:28+09:00",
+  "updated_at": "2026-12-26T09:53:45+09:00",
   "data": {
     "station_id": "olympic_park",
     "date": "2025-12-20",
@@ -39,7 +39,7 @@
       "highlight": "19시대",
       "text": "에 타면 덜 붐벼요"
     },
-    "description": "공연이 끝나는 21시대엔 평소의 17.5배가 탈 거예요.\n22시대엔 959명으로 줄어요.",
+    "description": "공연이 끝나는 21시대엔 평소의 17.4배가 탈 거예요.\n22시대엔 959명으로 줄어요.",
     "slots": [
       {
         "hour": "19",
@@ -65,11 +65,11 @@
       },
       {
         "hour": "21",
-        "expected": 5878,
+        "expected": 5857,
         "baseline": 336,
-        "ratio": 17.5,
+        "ratio": 17.4,
         "level": "crowded",
-        "message": "5,878명, 평소의 17.5배예요",
+        "message": "5,857명, 평소의 17.4배예요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
@@ -87,11 +87,11 @@
       },
       {
         "hour": "23",
-        "expected": 77,
-        "baseline": 77,
+        "expected": 76,
+        "baseline": 76,
         "ratio": 1.0,
         "level": "normal",
-        "message": "77명, 평소와 비슷해요",
+        "message": "76명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"

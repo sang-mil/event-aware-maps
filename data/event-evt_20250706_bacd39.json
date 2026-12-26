@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T10:05:28+09:00",
+  "updated_at": "2026-12-26T09:53:45+09:00",
   "data": {
     "id": "evt_20250706_bacd39",
     "type": "show",
@@ -45,7 +45,7 @@
           {
             "station_id": "olympic_park",
             "level": "crowded",
-            "message": "713명, 평소의 1.8배예요",
+            "message": "714명, 평소의 1.8배예요",
             "walk_min": null,
             "uncertain": false
           },

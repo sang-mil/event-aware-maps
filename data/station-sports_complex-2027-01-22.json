@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T10:05:28+09:00",
+  "updated_at": "2026-12-26T09:53:45+09:00",
   "data": {
     "station_id": "sports_complex",
     "date": "2027-01-22",
@@ -40,22 +40,22 @@
       },
       {
         "hour": "21",
-        "expected": 1076,
-        "baseline": 1058,
+        "expected": 1075,
+        "baseline": 1057,
         "ratio": 1.0,
         "level": "normal",
-        "message": "1,076명, 평소와 비슷해요",
+        "message": "1,075명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": true,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "22",
-        "expected": 517,
+        "expected": 518,
         "baseline": 370,
         "ratio": 1.4,
         "level": "normal",
-        "message": "517명, 평소의 1.4배예요",
+        "message": "518명, 평소의 1.4배예요",
         "recommended": false,
         "uncertain": true,
         "baseline_basis": "weekday_fallback"

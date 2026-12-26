@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T10:05:28+09:00",
+  "updated_at": "2026-12-26T09:53:45+09:00",
   "data": {
     "month": "2027-01",
     "days": [
@@ -582,6 +582,40 @@
             "show": true
           },
           "lotte_concert_hall": {
+            "show": true
+          }
+        },
+        "by_area": {
+          "olympic_park": {
+            "show": true
+          },
+          "jamsil": {
+            "show": true
+          }
+        }
+      },
+      {
+        "date": "2027-01-24",
+        "has_show": true,
+        "has_game": false,
+        "count": 8,
+        "by_venue": {
+          "woori_art_hall": {
+            "show": true
+          },
+          "muse_live": {
+            "show": true
+          },
+          "charlotte_theater": {
+            "show": true
+          },
+          "lotte_concert_hall": {
+            "show": true
+          },
+          "kspo_dome": {
+            "show": true
+          },
+          "olympic_hall": {
             "show": true
           }
         },

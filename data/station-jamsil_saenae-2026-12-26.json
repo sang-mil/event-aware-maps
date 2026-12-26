@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T10:05:28+09:00",
+  "updated_at": "2026-12-26T09:53:45+09:00",
   "data": {
     "station_id": "jamsil_saenae",
     "date": "2026-12-26",
@@ -18,11 +18,11 @@
     "slots": [
       {
         "hour": "19",
-        "expected": 1206,
+        "expected": 1208,
         "baseline": 1164,
         "ratio": 1.0,
         "level": "normal",
-        "message": "1,206명, 평소와 비슷해요",
+        "message": "1,208명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": true,
         "baseline_basis": "weekday_fallback"
@@ -40,11 +40,11 @@
       },
       {
         "hour": "21",
-        "expected": 978,
-        "baseline": 940,
+        "expected": 975,
+        "baseline": 938,
         "ratio": 1.0,
         "level": "normal",
-        "message": "978명, 평소와 비슷해요",
+        "message": "975명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": true,
         "baseline_basis": "weekday_fallback"

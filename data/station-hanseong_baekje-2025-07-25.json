@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T10:05:28+09:00",
+  "updated_at": "2026-12-26T09:53:45+09:00",
   "data": {
     "station_id": "hanseong_baekje",
     "date": "2025-07-25",
@@ -29,22 +29,22 @@
       },
       {
         "hour": "20",
-        "expected": 86,
+        "expected": 85,
         "baseline": 106,
         "ratio": 0.8,
         "level": "normal",
-        "message": "86명, 평소의 0.8배예요",
+        "message": "85명, 평소의 0.8배예요",
         "recommended": true,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "21",
-        "expected": 88,
+        "expected": 89,
         "baseline": 96,
         "ratio": 0.9,
         "level": "normal",
-        "message": "88명, 평소와 비슷해요",
+        "message": "89명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
@@ -52,7 +52,7 @@
       {
         "hour": "22",
         "expected": 88,
-        "baseline": 74,
+        "baseline": 73,
         "ratio": 1.2,
         "level": "normal",
         "message": "88명, 평소의 1.2배예요",
@@ -63,7 +63,7 @@
       {
         "hour": "23",
         "expected": 33,
-        "baseline": 24,
+        "baseline": 23,
         "ratio": 1.4,
         "level": "normal",
         "message": "33명, 평소의 1.4배예요",

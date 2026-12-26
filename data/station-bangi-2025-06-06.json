@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T10:05:28+09:00",
+  "updated_at": "2026-12-26T09:53:45+09:00",
   "data": {
     "station_id": "bangi",
     "date": "2025-06-06",
@@ -51,22 +51,22 @@
       },
       {
         "hour": "22",
-        "expected": 434,
-        "baseline": 434,
+        "expected": 432,
+        "baseline": 432,
         "ratio": 1.0,
         "level": "normal",
-        "message": "434명, 평소와 비슷해요",
+        "message": "432명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"
       },
       {
         "hour": "23",
-        "expected": 88,
-        "baseline": 88,
+        "expected": 87,
+        "baseline": 87,
         "ratio": 1.0,
         "level": "normal",
-        "message": "88명, 평소와 비슷해요",
+        "message": "87명, 평소와 비슷해요",
         "recommended": false,
         "uncertain": false,
         "baseline_basis": "weekday_fallback"

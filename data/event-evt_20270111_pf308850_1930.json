@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T10:05:28+09:00",
+  "updated_at": "2026-12-26T09:53:45+09:00",
   "data": {
     "id": "evt_20270111_pf308850_1930",
     "type": "show",
@@ -49,7 +49,7 @@
           {
             "station_id": "jamsil_saenae",
             "level": "normal",
-            "message": "726명, 평소와 비슷해요",
+            "message": "724명, 평소와 비슷해요",
             "walk_min": null,
             "uncertain": true
           }
