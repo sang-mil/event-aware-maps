@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-27T09:22:01+09:00",
+  "updated_at": "2026-12-28T09:33:58+09:00",
   "data": {
     "condition_label": {
       "to_name": null,
@@ -22,9 +22,9 @@
         "station_id": "olympic_park",
         "board_hour": "22",
         "walk_min": null,
-        "expected": 242,
+        "expected": 252,
         "level": "normal",
-        "compare_message": "242명, 평소와 비슷해요",
+        "compare_message": "252명, 평소와 비슷해요",
         "walk_by_venue": {
           "kspo_dome": {
             "walk_min": 12,
@@ -51,14 +51,14 @@
             "distance_m": 1062
           }
         },
-        "share": 0.24,
+        "share": 0.25,
         "share_by_venue": {
-          "grass_88": 0.42,
-          "kspo_dome": 0.42,
-          "muse_live": 0.24,
-          "olympic_hall": 0.24,
-          "ticketlink_live_arena": 0.24,
-          "woori_art_hall": 0.42
+          "grass_88": 0.43,
+          "kspo_dome": 0.43,
+          "muse_live": 0.25,
+          "olympic_hall": 0.25,
+          "ticketlink_live_arena": 0.25,
+          "woori_art_hall": 0.43
         },
         "uncertain": false
       },
@@ -71,9 +71,9 @@
         "station_id": "olympic_park",
         "board_hour": "21",
         "walk_min": null,
-        "expected": 333,
+        "expected": 340,
         "level": "normal",
-        "compare_message": "333명, 평소와 비슷해요",
+        "compare_message": "340명, 평소와 비슷해요",
         "walk_by_venue": {
           "kspo_dome": {
             "walk_min": 12,
@@ -102,12 +102,12 @@
         },
         "share": 0.34,
         "share_by_venue": {
-          "grass_88": 0.58,
-          "kspo_dome": 0.58,
+          "grass_88": 0.57,
+          "kspo_dome": 0.57,
           "muse_live": 0.34,
           "olympic_hall": 0.34,
           "ticketlink_live_arena": 0.34,
-          "woori_art_hall": 0.58
+          "woori_art_hall": 0.57
         },
         "uncertain": false
       },
@@ -120,9 +120,9 @@
         "station_id": "bangi",
         "board_hour": "21",
         "walk_min": null,
-        "expected": 413,
+        "expected": 420,
         "level": "normal",
-        "compare_message": "413명, 평소와 비슷해요",
+        "compare_message": "420명, 평소와 비슷해요",
         "walk_by_venue": {
           "kspo_dome": {
             "walk_min": 27,
@@ -149,13 +149,13 @@
             "distance_m": 1602
           }
         },
-        "share": 0.42,
+        "share": 0.41,
         "share_by_venue": {
           "grass_88": 0.0,
           "kspo_dome": 0.0,
-          "muse_live": 0.42,
-          "olympic_hall": 0.42,
-          "ticketlink_live_arena": 0.42,
+          "muse_live": 0.41,
+          "olympic_hall": 0.41,
+          "ticketlink_live_arena": 0.41,
           "woori_art_hall": 0.0
         },
         "uncertain": false

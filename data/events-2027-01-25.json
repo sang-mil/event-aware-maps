@@ -1,9 +1,14 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-27T09:22:01+09:00",
+  "updated_at": "2026-12-28T09:33:58+09:00",
   "data": {
     "date": "2027-01-25",
     "events": [],
-    "next_event": null
+    "next_event": {
+      "id": "evt_20270126_pf306264_1100",
+      "title": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+      "venue_id": "woori_art_hall",
+      "date": "2027-01-26"
+    }
   }
 }
