@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-28T09:33:58+09:00",
+  "updated_at": "2026-12-29T12:28:53+09:00",
   "data": {
     "date": "2027-01-23",
     "events": [
@@ -97,7 +97,7 @@
         "linkable": true
       },
       {
-        "id": "evt_20270123_pf309419_1700",
+        "id": "evt_20270123_pf309666_1700",
         "type": "show",
         "title": "KC 2st Concert: KOLLECTIVE [서울]",
         "venue_id": "olympic_hall",

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-28T09:33:58+09:00",
+  "updated_at": "2026-12-29T12:28:53+09:00",
   "data": {
     "month": "2027-01",
     "days": [
@@ -539,12 +539,15 @@
         "date": "2027-01-22",
         "has_show": true,
         "has_game": false,
-        "count": 5,
+        "count": 6,
         "by_venue": {
           "woori_art_hall": {
             "show": true
           },
           "charlotte_theater": {
+            "show": true
+          },
+          "olympic_hall": {
             "show": true
           },
           "kspo_dome": {
@@ -630,6 +633,28 @@
       },
       {
         "date": "2027-01-26",
+        "has_show": true,
+        "has_game": false,
+        "count": 3,
+        "by_venue": {
+          "woori_art_hall": {
+            "show": true
+          },
+          "charlotte_theater": {
+            "show": true
+          }
+        },
+        "by_area": {
+          "olympic_park": {
+            "show": true
+          },
+          "jamsil": {
+            "show": true
+          }
+        }
+      },
+      {
+        "date": "2027-01-27",
         "has_show": true,
         "has_game": false,
         "count": 3,
