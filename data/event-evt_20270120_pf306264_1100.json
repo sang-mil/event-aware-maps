@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-29T12:28:53+09:00",
+  "updated_at": "2026-12-30T10:48:22+09:00",
   "data": {
     "id": "evt_20270120_pf306264_1100",
     "type": "show",
@@ -42,6 +42,15 @@
       "no_data_message": "12시대는 혼잡 예상 정보가 없어요. 예상은 19~23시만 제공해요."
     },
     "same_day": [
+      {
+        "id": "evt_20270120_pf309725_1130",
+        "title": "국민대학교 종합예술대학원 Junior Gala Concert",
+        "venue_id": "lotte_concert_hall",
+        "start_at": "2027-01-20T11:30:00+09:00",
+        "end_at": "2027-01-20T13:00:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
       {
         "id": "evt_20270120_pf306264_1400",
         "title": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",

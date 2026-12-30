@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-29T12:28:53+09:00",
+  "updated_at": "2026-12-30T10:48:22+09:00",
   "data": {
     "id": "evt_20270105_pf307928_1930",
     "type": "show",
@@ -57,6 +57,15 @@
       }
     },
     "same_day": [
+      {
+        "id": "evt_20270105_pf309757_1130",
+        "title": "제18회 수지스즈키 바이올린첼로 전문학원 정기연주회",
+        "venue_id": "lotte_concert_hall",
+        "start_at": "2027-01-05T11:30:00+09:00",
+        "end_at": "2027-01-05T13:00:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
       {
         "id": "evt_20270105_pf292160_1930",
         "title": "겨울왕국 [서울]",

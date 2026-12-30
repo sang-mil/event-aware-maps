@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-29T12:28:53+09:00",
+  "updated_at": "2026-12-30T10:48:22+09:00",
   "data": {
     "id": "evt_20270122_pf306264_1100",
     "type": "show",
@@ -82,6 +82,15 @@
         "id": "evt_20270122_pf302528_2000",
         "title": "에픽하이 콘서트",
         "venue_id": "kspo_dome",
+        "start_at": "2027-01-22T20:00:00+09:00",
+        "end_at": "2027-01-22T22:00:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20270122_pf309735_2000",
+        "title": "제8회 대원문화재단 신년음악회",
+        "venue_id": "lotte_concert_hall",
         "start_at": "2027-01-22T20:00:00+09:00",
         "end_at": "2027-01-22T22:00:00+09:00",
         "end_at_source": "estimated",

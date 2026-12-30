@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-29T12:28:53+09:00",
+  "updated_at": "2026-12-30T10:48:22+09:00",
   "data": {
     "date": "2027-01-20",
     "events": [
@@ -21,6 +21,22 @@
           "station_id": "olympic_park",
           "level": "no_data"
         },
+        "linkable": true
+      },
+      {
+        "id": "evt_20270120_pf309725_1130",
+        "type": "show",
+        "title": "국민대학교 종합예술대학원 Junior Gala Concert",
+        "venue_id": "lotte_concert_hall",
+        "area": "jamsil",
+        "date": "2027-01-20",
+        "start_at": "2027-01-20T11:30:00+09:00",
+        "end_at": "2027-01-20T13:00:00+09:00",
+        "end_at_source": "estimated",
+        "status": "scheduled",
+        "change": null,
+        "game_state": null,
+        "nearest_station": null,
         "linkable": true
       },
       {

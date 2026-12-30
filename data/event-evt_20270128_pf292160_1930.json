@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-29T12:28:53+09:00",
+  "updated_at": "2026-12-30T10:48:22+09:00",
   "data": {
-    "id": "evt_20261229_pf292160_1930",
+    "id": "evt_20270128_pf292160_1930",
     "type": "show",
     "title": "겨울왕국 [서울]",
     "venue_id": "charlotte_theater",
     "area": "jamsil",
-    "date": "2026-12-29",
-    "start_at": "2026-12-29T19:30:00+09:00",
-    "end_at": "2026-12-29T21:45:00+09:00",
+    "date": "2027-01-28",
+    "start_at": "2027-01-28T19:30:00+09:00",
+    "end_at": "2027-01-28T21:45:00+09:00",
     "end_at_source": "estimated",
     "status": "scheduled",
     "change": null,
@@ -23,14 +23,14 @@
           {
             "station_id": "sports_complex",
             "level": "normal",
-            "message": "1,098명, 평소와 비슷해요",
+            "message": "2,120명, 평소와 비슷해요",
             "walk_min": null,
             "uncertain": true
           },
           {
             "station_id": "jamsil_saenae",
             "level": "normal",
-            "message": "920명, 평소와 비슷해요",
+            "message": "988명, 평소와 비슷해요",
             "walk_min": null,
             "uncertain": true
           }
@@ -42,14 +42,14 @@
           {
             "station_id": "sports_complex",
             "level": "normal",
-            "message": "374명, 평소와 비슷해요",
+            "message": "613명, 평소와 비슷해요",
             "walk_min": null,
             "uncertain": true
           },
           {
             "station_id": "jamsil_saenae",
             "level": "normal",
-            "message": "847명, 평소와 비슷해요",
+            "message": "968명, 평소와 비슷해요",
             "walk_min": null,
             "uncertain": true
           }
@@ -58,11 +58,20 @@
     },
     "same_day": [
       {
-        "id": "evt_20261229_pf307880_1930",
-        "title": "SERIES.L, 적재: Resonance",
-        "venue_id": "lotte_concert_hall",
-        "start_at": "2026-12-29T19:30:00+09:00",
-        "end_at": "2026-12-29T21:30:00+09:00",
+        "id": "evt_20270128_pf306264_1100",
+        "title": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+        "venue_id": "woori_art_hall",
+        "start_at": "2027-01-28T11:00:00+09:00",
+        "end_at": "2027-01-28T12:10:00+09:00",
+        "end_at_source": "estimated",
+        "type": "show"
+      },
+      {
+        "id": "evt_20270128_pf306264_1400",
+        "title": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+        "venue_id": "woori_art_hall",
+        "start_at": "2027-01-28T14:00:00+09:00",
+        "end_at": "2027-01-28T15:10:00+09:00",
         "end_at_source": "estimated",
         "type": "show"
       }

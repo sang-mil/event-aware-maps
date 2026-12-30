@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-29T12:28:53+09:00",
+  "updated_at": "2026-12-30T10:48:22+09:00",
   "data": {
     "date": "2027-01-22",
     "day_label": "1월 22일 (금)",
@@ -308,7 +308,7 @@
             "level": "crowded",
             "message": "330명, 평소의 2.1배예요",
             "recommended": false,
-            "uncertain": false,
+            "uncertain": true,
             "baseline_basis": "weekday_fallback"
           }
         ]
@@ -368,7 +368,7 @@
             "level": "normal",
             "message": "515명, 평소의 1.2배예요",
             "recommended": false,
-            "uncertain": false,
+            "uncertain": true,
             "baseline_basis": "weekday_fallback"
           }
         ]

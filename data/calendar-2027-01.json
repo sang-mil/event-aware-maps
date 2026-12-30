@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-29T12:28:53+09:00",
+  "updated_at": "2026-12-30T10:48:22+09:00",
   "data": {
     "month": "2027-01",
     "days": [
@@ -129,12 +129,12 @@
         "date": "2027-01-05",
         "has_show": true,
         "has_game": false,
-        "count": 2,
+        "count": 3,
         "by_venue": {
-          "charlotte_theater": {
+          "lotte_concert_hall": {
             "show": true
           },
-          "lotte_concert_hall": {
+          "charlotte_theater": {
             "show": true
           }
         },
@@ -492,15 +492,15 @@
         "date": "2027-01-20",
         "has_show": true,
         "has_game": false,
-        "count": 4,
+        "count": 5,
         "by_venue": {
           "woori_art_hall": {
             "show": true
           },
-          "charlotte_theater": {
+          "lotte_concert_hall": {
             "show": true
           },
-          "lotte_concert_hall": {
+          "charlotte_theater": {
             "show": true
           }
         },
@@ -539,7 +539,7 @@
         "date": "2027-01-22",
         "has_show": true,
         "has_game": false,
-        "count": 6,
+        "count": 7,
         "by_venue": {
           "woori_art_hall": {
             "show": true
@@ -551,6 +551,9 @@
             "show": true
           },
           "kspo_dome": {
+            "show": true
+          },
+          "lotte_concert_hall": {
             "show": true
           }
         },
@@ -655,6 +658,28 @@
       },
       {
         "date": "2027-01-27",
+        "has_show": true,
+        "has_game": false,
+        "count": 3,
+        "by_venue": {
+          "woori_art_hall": {
+            "show": true
+          },
+          "charlotte_theater": {
+            "show": true
+          }
+        },
+        "by_area": {
+          "olympic_park": {
+            "show": true
+          },
+          "jamsil": {
+            "show": true
+          }
+        }
+      },
+      {
+        "date": "2027-01-28",
         "has_show": true,
         "has_game": false,
         "count": 3,
