@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-30T10:48:22+09:00",
+  "updated_at": "2026-12-31T10:32:13+09:00",
   "data": {
-    "option_id": "now_olympic",
+    "option_id": "later_olympic",
     "board_station_id": "olympic_park",
     "to_station_id": null,
     "walk_min": null,
@@ -15,7 +15,7 @@
       {
         "type": "start",
         "title": "출발",
-        "detail": "23시대 출발",
+        "detail": "22시대 출발",
         "exit_no": null,
         "direction": null
       },
@@ -28,7 +28,7 @@
       },
       {
         "type": "board",
-        "title": "올림픽공원역에서 타기",
+        "title": "올림픽공원역에서 23시대에 타기",
         "detail": "5·9호선",
         "exit_no": null,
         "direction": null
